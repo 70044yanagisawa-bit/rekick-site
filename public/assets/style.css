@@ -1,23 +1,23 @@
 /* =========================================================
-   REKICK — 名刺に合わせた白・グレー基調、明朝、斜めのライン
+   REKICK — 白一色と広い余白。見出しは明朝、本文は游ゴシック
    色はここにまとめています。アクセント（--accent）は細い線と番号だけに使う。
    ========================================================= */
 :root{
-  --bg:#fbfbfa;
-  --gray:#f2f2f0;
-  --ink:#2a2a2a;
-  --sub:#6a6a68;
-  --line:#dcdcd8;
+  --bg:#fff;
+  --gray:#fff;
+  --ink:#2b1a14;         /* 真っ黒ではなく、黒に近い焦げ茶 */
+  --sub:#7d716c;
+  --line:#e7e2df;
   --accent:#7a3328;      /* 名刺の名前下の細い線の色 */
   --line-green:#06c755;  /* LINEボタン */
   --mincho:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
   --latin:"Cormorant Garamond","Shippori Mincho",serif;
-  --sans:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;
-  --w:1080px;
+  --sans:"游ゴシック体","Yu Gothic",YuGothic,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  --w:920px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{margin:0;font-variant-numeric:lining-nums;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;letter-spacing:.02em;-webkit-font-smoothing:antialiased;line-break:strict;overflow-x:hidden}
+body{margin:0;font-variant-numeric:lining-nums;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:500;font-size:14px;line-height:2.1;letter-spacing:.12em;-webkit-font-smoothing:antialiased;line-break:strict;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{font-family:var(--mincho);font-weight:600;line-height:1.55;letter-spacing:.04em;margin:0}
@@ -50,28 +50,9 @@ h1,h2,h3,p,li,dd,dt,summary{word-break:keep-all;overflow-wrap:anywhere}
 .nav a:not(.btn):hover{color:var(--ink)}
 .menu-btn{display:none}
 
-/* ---------- 斜めのライン（名刺の背景） ---------- */
-.slashes{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.slashes i{position:absolute;top:-30%;height:160%;transform:rotate(38deg);transform-origin:top left}
-.slashes i:nth-child(1){left:52%;width:1px;background:linear-gradient(transparent,#cfcfcb 30%,#cfcfcb 70%,transparent)}
-.slashes i:nth-child(2){left:66%;width:120px;background:linear-gradient(90deg,rgba(0,0,0,.035),rgba(0,0,0,0))}
-.slashes i:nth-child(3){left:84%;width:60px;background:linear-gradient(90deg,rgba(0,0,0,.025),rgba(0,0,0,0))}
-.slashes-soft i:nth-child(1){left:8%}
-.slashes-soft i:nth-child(2){left:78%}
 
 /* ---------- ヒーロー ---------- */
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 96px;overflow:hidden;background:linear-gradient(160deg,#fff 0%,var(--bg) 55%,#efefec 100%)}
-.hero-r{position:absolute;right:-4%;top:50%;width:min(56vw,620px);transform:translateY(-46%);opacity:.05;z-index:0}
-/* トップ最初の画面：白・グレー・黒がゆっくり流れるグラデーション（CSSだけ） */
-.hero-bg{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
-.hero-bg i{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform}
-.hero-bg i:nth-child(1){width:62vw;height:62vw;right:-18vw;bottom:-30vw;background:#151515;opacity:.85;animation:drift1 26s ease-in-out infinite alternate}
-.hero-bg i:nth-child(2){width:48vw;height:40vw;right:6vw;top:-6vw;background:#9a9a96;opacity:.55;animation:drift2 32s ease-in-out infinite alternate}
-.hero-bg i:nth-child(3){width:38vw;height:38vw;right:24vw;bottom:-14vw;background:#c9c9c5;opacity:.7;animation:drift3 22s ease-in-out infinite alternate}
-.hero-bg i:nth-child(4){width:30vw;height:22vw;right:-4vw;top:32%;background:#fdfdfc;opacity:.9;animation:drift2 28s ease-in-out infinite alternate-reverse}
-@keyframes drift1{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-6vw,-4vw) scale(1.08)}100%{transform:translate(-2vw,-9vw) scale(.96)}}
-@keyframes drift2{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(-8vw,6vw) rotate(25deg)}}
-@keyframes drift3{0%{transform:translate(0,0) scale(1)}100%{transform:translate(7vw,-6vw) scale(1.15)}}
 .hero-label{font-family:var(--latin);font-size:18px;letter-spacing:.12em;color:var(--sub);margin-bottom:28px}
 .hero-copy{font-size:clamp(30px,4.6vw,52px);letter-spacing:.05em;line-height:1.6}
 .hero-mission{margin-top:28px;font-family:var(--mincho);font-size:clamp(17px,1.8vw,21px);letter-spacing:.08em;display:inline-block;padding-bottom:10px;border-bottom:1px solid var(--accent)}
@@ -145,7 +126,6 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 
 /* 言葉 */
 .words{background:#fff}
-.words-r{position:absolute;left:-6%;bottom:-12%;width:min(48vw,480px);opacity:.04}
 .words-list{margin:0;display:grid;gap:0}
 .words-list div{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:baseline;padding:32px 0;border-top:1px solid var(--line)}
 .words-list div:last-child{border-bottom:1px solid var(--line)}
@@ -164,7 +144,6 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 
 /* 「ブレない」とは（大きく見せる） */
 .statement{position:relative;overflow:hidden;background:#fff;padding:140px 0;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.statement-r{position:absolute;left:50%;top:50%;width:min(70vw,560px);transform:translate(-50%,-50%);opacity:.04}
 .statement-term{font-family:var(--mincho);font-size:clamp(18px,2vw,22px);letter-spacing:.1em;color:var(--sub)}
 .statement-term span{color:var(--ink);font-weight:700;font-size:1.5em;letter-spacing:.05em}
 .statement-sub{margin-top:36px;font-family:var(--mincho);font-size:clamp(17px,2vw,22px);letter-spacing:.07em;color:var(--sub)}
@@ -184,7 +163,6 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 
 /* 下層ページの見出し */
 .page-head{position:relative;overflow:hidden;padding:168px 0 88px;background:linear-gradient(160deg,#fff 0%,var(--bg) 55%,#efefec 100%);border-bottom:1px solid var(--line)}
-.page-head .hero-r{width:min(40vw,420px);opacity:.05}
 .page-head h1{font-size:clamp(30px,4.4vw,48px);letter-spacing:.05em}
 .crumb{font-size:13px;color:var(--sub);margin-bottom:40px}
 .crumb a{text-decoration:none;color:var(--sub)}
@@ -257,8 +235,6 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 
 /* 申し込み */
 .trial{background:var(--ink);color:#fff;text-align:center}
-.trial .slashes i:nth-child(1){background:linear-gradient(transparent,#555 30%,#555 70%,transparent)}
-.trial .slashes i:nth-child(2),.trial .slashes i:nth-child(3){background:linear-gradient(90deg,rgba(255,255,255,.04),rgba(255,255,255,0))}
 .trial .eyebrow{justify-content:center;color:#b5b5b1}
 .trial .lead{margin:28px auto 44px;color:#cfcfcb}
 .trial-sub{margin-top:18px;font-size:13px;color:#b5b5b1}
@@ -314,12 +290,7 @@ h2{font-size:clamp(24px,3.2vw,36px)}
   .nav.open{opacity:1;visibility:visible;transform:none}
   .nav a:not(.btn){padding:16px 4px;border-bottom:1px solid var(--line);color:var(--ink)}
   .nav .btn{margin-top:20px;min-height:52px}
-  .hero-bg i:nth-child(1){width:120vw;height:90vw;right:-40vw;bottom:-55vw}
-  .hero-bg i:nth-child(2){width:80vw;height:60vw;right:-30vw;top:auto;bottom:10vw;opacity:.45}
-  .hero-bg i:nth-child(3){width:70vw;height:60vw;right:30vw;bottom:-40vw}
-  .hero-bg i:nth-child(4){display:none}
   .hero{padding:104px 0 88px;min-height:92svh}
-  .hero-r{width:86vw;right:-22%;top:40%}
   .hero-label{font-size:15px;margin-bottom:20px}
   .hero-cta .btn{width:100%}
   .hero-name{display:none}
@@ -340,7 +311,6 @@ h2{font-size:clamp(24px,3.2vw,36px)}
   .link-card{padding:22px 20px;font-size:16px;margin-top:36px}
   .link-card i{width:40px;height:40px}
   .page-head{padding:120px 0 64px}
-  .page-head .hero-r{width:70vw;right:-20%}
   .crumb{margin-bottom:28px}
   .section-tight{padding-top:64px}
   .note-grid{grid-template-columns:1fr;gap:24px}
@@ -378,4 +348,62 @@ h2{font-size:clamp(24px,3.2vw,36px)}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
+}
+
+
+/* =========================================================
+   白一色・広い余白・細い線で区切る（参考：余白と文字の雰囲気）
+   ここより上の設定を上書きしています
+   ========================================================= */
+.site-header{background:rgba(255,255,255,.9)}
+.hero{background:#fff;min-height:92svh}
+.hero-copy{font-weight:600;letter-spacing:.06em}
+.hero-lead{font-size:14px}
+.page-head{background:#fff;border-bottom:0;padding:176px 0 40px}
+.section{padding:168px 0}
+.section-tight{padding-top:96px}
+.section-gray{background:#fff}
+/* セクションの区切りは細い線1本（中身の幅にそろえる） */
+main>section+section::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(100% - 48px,var(--w));height:1px;background:var(--line);z-index:1}
+.statement{background:#fff;border:0;padding:168px 0}
+.statement-quote{background:#fff}
+h2{font-weight:600;letter-spacing:.06em}
+.lead{font-size:14px}
+/* 本文の大きさを14pxにそろえる */
+.door p:not(.door-small),.card p,.profile-body>p:not(.profile-role):not(.profile-name),.faq details p,.story p:not(.story-when),.plan-notes,.door .door-small{font-size:14px}
+.worries li,.teaser-points li{font-size:16px}
+.door{background:#fff}
+.flow li{background:#fff}
+.note-img{background:#f3f0ee}
+/* 「くわしく読む」などは細い線のボタン */
+.link-card{background-color:transparent;border:1px solid var(--ink);font-size:14px;letter-spacing:.14em;padding:20px 28px}
+.link-card i{width:40px;height:40px}
+/* 申し込み欄とフッターも白 */
+.trial{background:#fff;color:var(--ink)}
+.trial .lead{color:var(--sub)}
+.trial-sub{color:var(--sub)}
+.site-footer{background:#fff;color:var(--sub);border-top:1px solid var(--line)}
+.site-footer .logo{color:var(--ink)}
+.footer-info dt{color:#a69c97}
+.footer-links a,.footer-info a{color:var(--sub)}
+.footer-links a:hover{color:var(--ink)}
+.copy{color:#a69c97}
+@media (max-width:760px){
+  .section{padding:112px 0}
+  .section-tight{padding-top:64px}
+  .statement{padding:112px 0}
+  .page-head{padding:128px 0 24px}
+  .hero{min-height:88svh}
+}
+/* 幅を狭くしたぶんの調整 */
+.for-title{font-size:clamp(28px,2.9vw,38px)}
+.flow{grid-template-columns:repeat(2,1fr);gap:28px 32px}
+.flow li:nth-child(2)::after{display:none}
+.flow li:not(:last-child)::after{right:-21px}
+.facts dd{font-size:15px}
+@media (max-width:760px){
+  .flow{grid-template-columns:1fr}
+  .flow li:nth-child(2)::after{display:block}
+  .flow li:not(:last-child)::after{right:auto}
+  .for-title{font-size:28px}
 }

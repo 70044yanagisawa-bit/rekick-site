@@ -30,11 +30,11 @@ h1,h2,h3,p,li,dd,dt,summary{word-break:keep-all;overflow-wrap:anywhere}
 
 /* ---------- ボタン ---------- */
 /* カーソルを置くと、白が左から右へ流れて色が入れ替わる */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:56px;padding:14px 36px;background-color:var(--ink);background-image:linear-gradient(#fff,#fff);background-repeat:no-repeat;background-position:left center;background-size:0% 100%;color:#fff;text-decoration:none;font-family:var(--mincho);font-weight:600;letter-spacing:.06em;border:1px solid var(--ink);transition:background-size .5s cubic-bezier(.65,0,.35,1),color .4s cubic-bezier(.65,0,.35,1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:56px;padding:14px 36px;background-color:var(--ink);background-image:linear-gradient(#fff,#fff);background-repeat:no-repeat;background-position:left center;background-size:0% 100%;color:#fff;text-decoration:none;font-family:var(--mincho);font-weight:600;letter-spacing:.06em;border:1px solid var(--ink);border-radius:999px;transition:background-size .5s cubic-bezier(.65,0,.35,1),color .4s cubic-bezier(.65,0,.35,1)}
 .btn::after{content:"";width:18px;height:1px;background:currentColor;transition:width .25s}
 .btn:hover,.btn:focus-visible{background-size:100% 100%;color:var(--ink)}
 .btn:hover::after{width:26px}
-.btn-sm{min-height:40px;padding:8px 20px;font-size:14px}
+.btn-sm{min-height:40px;padding:8px 22px;font-size:14px}
 .btn-sm::after{display:none}
 /* 無料トライアル（LINE）のボタンはすべて緑 */
 .btn-line,.btn.js-line{background-color:var(--line-green);border-color:var(--line-green);color:#fff}
@@ -355,8 +355,8 @@ h2{font-size:clamp(24px,3.2vw,36px)}
   .trial .btn,.hero-cta .btn{width:100%;padding:14px 16px;letter-spacing:.04em}
   .trial .btn::after{display:none}
   .site-footer{padding-bottom:120px}
-  .fix-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;align-items:center;justify-content:center;gap:10px;min-height:54px;background:var(--line-green);color:#fff;text-decoration:none;font-family:var(--mincho);font-weight:600;letter-spacing:.06em;box-shadow:0 6px 20px rgba(0,0,0,.16);transform:translateY(140%);transition:transform .35s}
-  .fix-cta span{font-size:12px;border:1px solid rgba(255,255,255,.7);padding:1px 8px;letter-spacing:.03em}
+  .fix-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;align-items:center;justify-content:center;gap:10px;min-height:54px;background:var(--line-green);color:#fff;text-decoration:none;font-family:var(--mincho);font-weight:600;letter-spacing:.06em;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.16);transform:translateY(140%);transition:transform .35s}
+  .fix-cta span{font-size:12px;border:1px solid rgba(255,255,255,.7);border-radius:999px;padding:1px 10px;letter-spacing:.03em}
   .fix-cta.show{transform:none}
 }
 

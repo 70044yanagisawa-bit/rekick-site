@@ -50,3 +50,12 @@ const io = new IntersectionObserver(
   { rootMargin: "0px 0px -10% 0px" }
 );
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+// ファーストビューの写真：読み込めてからアニメーションを始める
+const heroPhoto = document.querySelector(".hero-photo");
+if (heroPhoto) {
+  const bg = heroPhoto.querySelector(".hero-bg");
+  const go = () => heroPhoto.classList.add("ready");
+  if (bg.complete) go();
+  else { bg.addEventListener("load", go); bg.addEventListener("error", go); setTimeout(go, 3000); }
+}

@@ -14,6 +14,7 @@ public/assets/note-data.js noteページに並べる記事のリスト（ここ�
 public/assets/note/        noteカードのイメージ画像を置くフォルダ
 public/assets/style.css    デザイン（色は先頭の :root にまとめてある）
 public/assets/main.js      LINEのURL・メニュー開閉・スクロール表示
+public/assets/hero-gradient.js  トップ最初の画面の、白・グレー・黒が流れる背景（WebGL）
 public/assets/hatanaka.webp  代表の写真
 public/assets/r-mark.svg   名刺の「R」をもとにした透かし
 public/assets/og.png       SNS・LINEで共有したときの画像（1200×630）
@@ -55,7 +56,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 
 ## CSS・JSを変えたとき
 
-各HTMLは `style.css?v=20261207m` のように版番号付きで読み込んでいます。
+各HTMLは `style.css?v=20261207n` のように版番号付きで読み込んでいます。
 CSSやJSを変えたら、4つのHTMLの `?v=` の数字を新しい日付に変えてください
 （古いCSSがブラウザに残って崩れて見えるのを防ぐため）。
 

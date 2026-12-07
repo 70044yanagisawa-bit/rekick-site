@@ -136,7 +136,7 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 /* 言葉 */
 .words{background:#fff}
 .words-r{position:absolute;left:-6%;bottom:-12%;width:min(48vw,480px);opacity:.04}
-.words-list{margin:56px 0 0;display:grid;gap:0}
+.words-list{margin:0;display:grid;gap:0}
 .words-list div{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:baseline;padding:32px 0;border-top:1px solid var(--line)}
 .words-list div:last-child{border-bottom:1px solid var(--line)}
 .words-list dt{font-family:var(--latin);font-size:20px;letter-spacing:.12em;color:var(--sub)}

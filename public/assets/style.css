@@ -211,6 +211,9 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 .split .faq{margin-top:0}
 .split .teaser-points{grid-template-columns:1fr;gap:0;margin-top:0}
 .split .teaser-points li{padding:22px 0;border-top:1px solid var(--line)}
+/* 文頭のチェック印（アクセント色の細い丸＋チェック） */
+.split .teaser-points li{display:flex;align-items:flex-start;gap:16px}
+.split .teaser-points li::before{content:"";flex:none;width:24px;height:24px;margin-top:.25em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237a3328' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='11'/%3E%3Cpath d='M7 12.4l3.3 3.2L17 8.8'/%3E%3C/svg%3E") center/contain no-repeat}
 .split .teaser-points li:first-child{border-top-color:var(--ink)}
 .split .link-card{margin-top:32px}
 /* 「対象の方」の見出しは大きく、見出し側の幅を少し広げる */

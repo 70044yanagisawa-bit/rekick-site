@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers（静的アセットのみ）の設定。
+  // public/ の中身をそのまま配信するだけで、サーバー側のコードは動かしていない。
+  "name": "rekick-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}

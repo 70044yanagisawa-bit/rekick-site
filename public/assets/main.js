@@ -1,0 +1,51 @@
+// ============================================================
+// LINE公式アカウントの友だち追加URL。
+// ここに入れると、サイト内の「無料トライアル」ボタンがすべてLINEにつながります。
+// 空のままだと、ボタンはページ下の申し込み欄へ移動するだけです。
+// 例: "https://lin.ee/xxxxxxx"
+// ============================================================
+const LINE_URL = ""; // TODO: LINE公式アカウントのURLを入れる
+
+document.documentElement.classList.remove("no-js");
+
+// 申し込みボタンをLINEへ
+if (LINE_URL) {
+  document.querySelectorAll(".js-line").forEach((a) => {
+    a.href = LINE_URL;
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+}
+
+// メニュー開閉（スマホ）
+const btn = document.querySelector(".menu-btn");
+const nav = document.getElementById("site-nav");
+const setMenu = (open) => {
+  btn.setAttribute("aria-expanded", String(open));
+  nav.classList.toggle("open", open);
+};
+btn.addEventListener("click", () => setMenu(btn.getAttribute("aria-expanded") !== "true"));
+nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+
+// ヘッダーの線と、スマホの固定ボタン
+const header = document.querySelector(".site-header");
+const fix = document.querySelector(".fix-cta");
+const hero = document.querySelector(".hero");
+const trial = document.getElementById("trial");
+const onScroll = () => {
+  const y = window.scrollY;
+  header.classList.toggle("scrolled", y > 8);
+  const trialTop = trial.getBoundingClientRect().top;
+  fix.classList.toggle("show", y > hero.offsetHeight * 0.7 && trialTop > window.innerHeight);
+};
+window.addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+
+// スクロールで少し上がる
+const io = new IntersectionObserver(
+  (entries) => entries.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }),
+  { rootMargin: "0px 0px -10% 0px" }
+);
+document.querySelectorAll(".reveal").forEach((el) => io.observe(el));

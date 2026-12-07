@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" fill="#1e1e1e">
+  <!-- 名刺の大きな「R」をもとにした透かし用のマーク -->
+  <path d="M0 0H58A35 35 0 0 1 58 70H24V48H57A13 13 0 0 0 57 22H24V120H0Z"/>
+  <path d="M42 70H67L100 120H74Z"/>
+</svg>

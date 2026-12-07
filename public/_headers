@@ -3,9 +3,25 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
 
-# ファイル名にハッシュを付けていないので、更新がすぐ反映されるよう1日で切る
-/assets/*
+# CSS・JS は毎回「更新されていないか」を確認する（変わっていなければ再ダウンロードはしない）
+# デザインを変えたときに、古いCSSのまま崩れて見えるのを防ぐため
+/assets/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+/assets/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+# 画像はほとんど変わらないので1日
+/assets/*.png
+  Cache-Control: public, max-age=86400
+/assets/*.webp
+  Cache-Control: public, max-age=86400
+/assets/*.svg
   Cache-Control: public, max-age=86400
 
+# ページ本体（HTML）は常に最新を確認
 /
+  Cache-Control: public, max-age=0, must-revalidate
+/program/
+  Cache-Control: public, max-age=0, must-revalidate
+/note/
   Cache-Control: public, max-age=0, must-revalidate

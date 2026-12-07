@@ -4,7 +4,7 @@
 // 空のままだと、ボタンはページ下の申し込み欄へ移動するだけです。
 // 例: "https://lin.ee/xxxxxxx"
 // ============================================================
-const LINE_URL = ""; // TODO: LINE公式アカウントのURLを入れる
+const LINE_URL = "https://lin.ee/TPSVSPO";
 
 document.documentElement.classList.remove("no-js");
 

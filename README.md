@@ -23,7 +23,6 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 
 ## 公開前に埋めるところ（`TODO` で検索）
 
-- [ ] **LINE公式アカウントのURL** — `public/assets/main.js` の先頭 `LINE_URL`。ここに入れるだけで、サイト内の申し込みボタンがすべてLINEにつながります
 - [ ] **noteのプロフィールURLと記事** — `public/assets/note-data.js`（下の「noteの記事を足す」）
 - [ ] **料金** — 載せると決まったら、`public/program/index.html` の各プランの回数の下に `<p class="plan-price">…<small>円（税込）</small></p>` を追加（デザインは用意済み）
 - [ ] **経営者・一般向けプラン** — 決まったら `public/program/index.html` の「アスリート向けプラン」の下に追加

@@ -2,12 +2,13 @@
 
 公開URL: https://rekick.site/ （Cloudflareのアカウント: Rekick.ht@gmail.com）
 
-元プロサッカー選手・畠中佑樹による、1対1のメンタルパフォーマンスコーチング「REKICK」のサイトです（トップ／プログラム／note の3ページ）。
+元プロサッカー選手・畠中佑樹による、1対1のメンタルパフォーマンスコーチング「REKICK」のサイトです（トップ／プログラム／代表について／note の4ページ）。
 静的HTML／CSS／JavaScriptだけで作っています。ビルド不要、バックエンドなし。Cloudflare Workers（静的アセット配信）で公開します。
 
 ```
 public/index.html          トップページ（文章はここを直接編集）
 public/program/index.html  2ページ目：伴走の中身とアスリート向けプラン
+public/profile/index.html  代表について：これまでの歩みと経歴
 public/note/index.html     noteの記事一覧ページ
 public/assets/note-data.js noteページに並べる記事のリスト（ここに書き足す）
 public/assets/note/        noteカードのイメージ画像を置くフォルダ
@@ -24,6 +25,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 ## 公開前に埋めるところ（`TODO` で検索）
 
 - [ ] **noteのプロフィールURLと記事** — `public/assets/note-data.js`（下の「noteの記事を足す」）
+- [ ] **代表の詳しい経歴** — `public/profile/index.html` の `TODO`（年・所属チーム・資格など）
 - [ ] **料金** — 載せると決まったら、`public/program/index.html` の各プランの回数の下に `<p class="plan-price">…<small>円（税込）</small></p>` を追加（デザインは用意済み）
 - [ ] **経営者・一般向けプラン** — 決まったら `public/program/index.html` の「アスリート向けプラン」の下に追加
 
@@ -48,13 +50,13 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 
 ## ヘッダー・フッターを直すとき
 
-3ページとも同じヘッダー・フッターをそれぞれのHTMLに書いています。メニューやフッターを変えるときは、
-`index.html`・`program/index.html`・`note/index.html` の3つを同じように直してください。
+4ページとも同じヘッダー・フッターをそれぞれのHTMLに書いています。メニューやフッターを変えるときは、
+`index.html`・`program/index.html`・`profile/index.html`・`note/index.html` の4つを同じように直してください。
 
 ## CSS・JSを変えたとき
 
-各HTMLは `style.css?v=20261207k` のように版番号付きで読み込んでいます。
-CSSやJSを変えたら、3つのHTMLの `?v=` の数字を新しい日付に変えてください
+各HTMLは `style.css?v=20261207l` のように版番号付きで読み込んでいます。
+CSSやJSを変えたら、4つのHTMLの `?v=` の数字を新しい日付に変えてください
 （古いCSSがブラウザに残って崩れて見えるのを防ぐため）。
 
 ## 表記のルール（事業説明より）

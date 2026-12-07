@@ -29,15 +29,16 @@ h1,h2,h3,p,li,dd,dt,summary{word-break:keep-all;overflow-wrap:anywhere}
 .wrap-narrow{--w:760px}
 
 /* ---------- ボタン ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:56px;padding:14px 36px;background:var(--ink);color:#fff;text-decoration:none;font-family:var(--mincho);font-weight:600;letter-spacing:.12em;border:1px solid var(--ink);transition:background .25s,color .25s}
+/* カーソルを置くと、白が左から右へ流れて色が入れ替わる */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:56px;padding:14px 36px;background-color:var(--ink);background-image:linear-gradient(#fff,#fff);background-repeat:no-repeat;background-position:left center;background-size:0% 100%;color:#fff;text-decoration:none;font-family:var(--mincho);font-weight:600;letter-spacing:.12em;border:1px solid var(--ink);transition:background-size .5s cubic-bezier(.65,0,.35,1),color .4s cubic-bezier(.65,0,.35,1)}
 .btn::after{content:"";width:18px;height:1px;background:currentColor;transition:width .25s}
-.btn:hover{background:#fff;color:var(--ink)}
+.btn:hover,.btn:focus-visible{background-size:100% 100%;color:var(--ink)}
 .btn:hover::after{width:26px}
 .btn-sm{min-height:40px;padding:8px 20px;font-size:14px}
 .btn-sm::after{display:none}
 /* 無料トライアル（LINE）のボタンはすべて緑 */
-.btn-line,.btn.js-line{background:var(--line-green);border-color:var(--line-green);color:#fff}
-.btn-line:hover,.btn.js-line:hover{color:#05a648;background:#fff}
+.btn-line,.btn.js-line{background-color:var(--line-green);border-color:var(--line-green);color:#fff}
+.btn-line:hover,.btn.js-line:hover,.btn-line:focus-visible,.btn.js-line:focus-visible{color:#05a648}
 
 /* ---------- ヘッダー ---------- */
 .site-header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(251,251,250,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
@@ -164,10 +165,10 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 .teaser-points{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .teaser-points li{padding-top:24px;border-top:1px solid var(--ink);font-family:var(--mincho);font-size:18px;line-height:1.7}
 .teaser-points .num{display:block;margin-bottom:8px}
-.link-card{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 36px;background:var(--gray);border:1px solid var(--line);text-decoration:none;font-family:var(--mincho);font-weight:600;font-size:18px;letter-spacing:.1em;transition:background .25s,color .25s}
+.link-card{margin-top:48px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 36px;background-color:var(--gray);background-image:linear-gradient(var(--ink),var(--ink));background-repeat:no-repeat;background-position:left center;background-size:0% 100%;border:1px solid var(--line);text-decoration:none;font-family:var(--mincho);font-weight:600;font-size:18px;letter-spacing:.1em;transition:background-size .6s cubic-bezier(.65,0,.35,1),color .45s cubic-bezier(.65,0,.35,1)}
 .link-card i{flex:none;width:48px;height:48px;border:1px solid var(--ink);border-radius:50%;position:relative;transition:transform .25s}
 .link-card i::before{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;border-top:1px solid var(--ink);border-right:1px solid var(--ink);transform:translate(-70%,-50%) rotate(45deg)}
-.link-card:hover{background:var(--ink);color:#fff}
+.link-card:hover,.link-card:focus-visible{background-size:100% 100%;color:#fff}
 .link-card:hover i{border-color:#fff;transform:translateX(4px)}
 .link-card:hover i::before{border-color:#fff}
 

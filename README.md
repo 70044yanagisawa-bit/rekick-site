@@ -28,7 +28,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 - [ ] **noteのプロフィールURLと記事** — `public/assets/note-data.js`（下の「noteの記事を足す」）
 - [ ] **代表の詳しい経歴** — `public/profile/index.html` の `TODO`（年・所属チーム・資格など）
 - [ ] **料金** — 載せると決まったら、`public/program/index.html` の各プランの回数の下に `<p class="plan-price">…<small>円（税込）</small></p>` を追加（デザインは用意済み）
-- [ ] **トップの写真3枚** — 今は仮の素材（Unsplash、白黒に加工）。ご本人の写真が届いたら `public/assets/photos/` の `summit`（一番上。横2000pxのwebp）と `fog`・`pitch`（横2000px と スマホ用 `-sm` 横1000px の webp）を差し替え
+- [ ] **トップの写真3枚** — 今は仮の素材（Unsplash、白黒に加工）。ご本人の写真が届いたら `public/assets/photos/` の `summit`（一番上。横2000pxのwebp）と `fog`・`pitch`（pitch は「0円提示」の背景。横2000px と スマホ用 `-sm` 横1000px の webp）を差し替え
 - [ ] **経営者・一般向けプラン** — 決まったら `public/program/index.html` の「アスリート向けプラン」の下に追加
 
 住所と電話番号は、方針どおりサイトには載せていません（メールのみ）。
@@ -57,7 +57,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 
 ## CSS・JSを変えたとき
 
-各HTMLは `style.css?v=20261207u` のように版番号付きで読み込んでいます。
+各HTMLは `style.css?v=20261207v` のように版番号付きで読み込んでいます。
 CSSやJSを変えたら、4つのHTMLの `?v=` の数字を新しい日付に変えてください
 （古いCSSがブラウザに残って崩れて見えるのを防ぐため）。
 

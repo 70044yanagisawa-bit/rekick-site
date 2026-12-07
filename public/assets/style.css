@@ -213,9 +213,9 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 .split .teaser-points li{padding:22px 0;border-top:1px solid var(--line)}
 .split .teaser-points li:first-child{border-top-color:var(--ink)}
 .split .link-card{margin-top:32px}
-/* 2つの入口カードは高さをずらす */
-.doors{align-items:start}
-.doors .door:nth-child(2){margin-top:72px}
+/* 「対象の方」の見出しは大きく、見出し側の幅を少し広げる */
+#for .split{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px}
+.for-title{font-size:clamp(30px,3.3vw,44px);line-height:1.6}
 /* 考え方の4段階のピクトグラム（黒一色。04の黒いカードでは白） */
 .flow-top{display:flex;align-items:center;justify-content:space-between}
 .flow-icon{display:block;width:48px;height:48px;color:var(--ink)}
@@ -308,9 +308,9 @@ h2{font-size:clamp(24px,3.2vw,36px)}
   .section-tight{padding-top:64px}
   .note-grid{grid-template-columns:1fr;gap:24px}
   .nav a[aria-current="page"]{border-bottom-color:var(--line);color:var(--accent)}
-  .split{grid-template-columns:1fr;gap:32px}
+  .split,#for .split{grid-template-columns:1fr;gap:32px}
+  .for-title{font-size:30px}
   .split-head{position:static}
-  .doors .door:nth-child(2){margin-top:0}
   .flow-icon{display:block;width:48px;height:48px;color:var(--ink)}
 .flow-icon svg{display:block;width:100%;height:100%}
 .flow li:last-child .flow-icon{color:#fff}

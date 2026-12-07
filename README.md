@@ -1,5 +1,7 @@
 # REKICK 公式サイト
 
+公開URL: https://rekick.site/ （Cloudflareのアカウント: Rekick.ht@gmail.com）
+
 元プロサッカー選手・畠中佑樹による、1対1のメンタルパフォーマンスコーチング「REKICK」の1ページサイトです。
 静的HTML／CSS／JavaScriptだけで作っています。ビルド不要、バックエンドなし。Cloudflare Workers（静的アセット配信）で公開します。
 
@@ -9,6 +11,7 @@ public/assets/style.css    デザイン（色は先頭の :root にまとめて�
 public/assets/main.js      LINEのURL・メニュー開閉・スクロール表示
 public/assets/hatanaka.webp  代表の写真
 public/assets/r-mark.svg   名刺の「R」をもとにした透かし
+public/assets/og.png       SNS・LINEで共有したときの画像（1200×630）
 public/favicon.svg         タブのアイコン
 public/_headers            キャッシュとセキュリティヘッダー
 wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ）
@@ -19,8 +22,6 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 - [ ] **LINE公式アカウントのURL** — `public/assets/main.js` の先頭 `LINE_URL`。ここに入れるだけで、サイト内の申し込みボタンがすべてLINEにつながります
 - [ ] **料金** — 載せると決まったら、各プランの回数の下に `<p class="plan-price">…<small>円（税込）</small></p>` を追加（デザインは用意済み）
 - [ ] **経営者・一般向けプラン** — 決まったら「アスリート向けプラン」の下に追加
-- [ ] **公開ドメイン** — `<head>` に `og:url` と `canonical` を追加
-- [ ] **SNS共有用の画像** — 1200×630 を作ったら `og:image` を追加
 
 住所と電話番号は、方針どおりサイトには載せていません（メールのみ）。
 
@@ -40,8 +41,8 @@ cd public && python3 -m http.server 8080
 
 1. Cloudflareダッシュボード → **Workers & Pages** → **Create** → Gitリポジトリを接続し、このリポジトリを選ぶ
 2. Build command は空のまま、Deploy command は `npx wrangler deploy`
-3. **Deploy** → `rekick-site.<アカウント名>.workers.dev` で公開
-4. 独自ドメインは Worker の **Settings → Domains & Routes** から追加
+3. **Deploy**
+4. Worker の **Domains → Add Domain** で `rekick.site` を追加（ドメインと同じCloudflareアカウントで作ること）
 
 以降は `git push` するたびに自動で反映されます。
 

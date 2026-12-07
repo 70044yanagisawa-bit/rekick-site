@@ -216,9 +216,11 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 /* 2つの入口カードは高さをずらす */
 .doors{align-items:start}
 .doors .door:nth-child(2){margin-top:72px}
-/* 考え方の4段階の絵文字 */
+/* 考え方の4段階のピクトグラム（黒一色。04の黒いカードでは白） */
 .flow-top{display:flex;align-items:center;justify-content:space-between}
-.flow-emoji{font-size:30px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.flow-icon{display:block;width:48px;height:48px;color:var(--ink)}
+.flow-icon svg{display:block;width:100%;height:100%}
+.flow li:last-child .flow-icon{color:#fff}
 
 /* 申し込み */
 .trial{background:var(--ink);color:#fff;text-align:center}
@@ -309,7 +311,9 @@ h2{font-size:clamp(24px,3.2vw,36px)}
   .split{grid-template-columns:1fr;gap:32px}
   .split-head{position:static}
   .doors .door:nth-child(2){margin-top:0}
-  .flow-emoji{font-size:26px}
+  .flow-icon{display:block;width:48px;height:48px;color:var(--ink)}
+.flow-icon svg{display:block;width:100%;height:100%}
+.flow li:last-child .flow-icon{color:#fff}
   .sub-h{margin-top:72px;font-size:19px}
   .plans{grid-template-columns:1fr}
   .plan{padding:28px 20px;display:flex;align-items:baseline;justify-content:center;gap:24px}

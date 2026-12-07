@@ -15,7 +15,7 @@ public/assets/note/        noteカードのイメージ画像を置くフォル�
 public/assets/style.css    デザイン（色は先頭の :root にまとめてある）
 public/assets/main.js      LINEのURL・メニュー開閉・スクロール表示
 public/assets/hatanaka.webp  代表の写真
-public/assets/photos/      トップの写真の帯（今は仮の素材。同じ名前で差し替え）
+public/assets/photos/      トップの一番上の写真（summit）と写真の帯（fog・pitch）。今は仮の素材。同じ名前で差し替え
 public/assets/r-mark.svg   名刺の「R」をもとにした透かし
 public/assets/og.png       SNS・LINEで共有したときの画像（1200×630）
 public/favicon.svg         タブのアイコン
@@ -28,7 +28,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 - [ ] **noteのプロフィールURLと記事** — `public/assets/note-data.js`（下の「noteの記事を足す」）
 - [ ] **代表の詳しい経歴** — `public/profile/index.html` の `TODO`（年・所属チーム・資格など）
 - [ ] **料金** — 載せると決まったら、`public/program/index.html` の各プランの回数の下に `<p class="plan-price">…<small>円（税込）</small></p>` を追加（デザインは用意済み）
-- [ ] **トップの写真3枚** — 今は仮の素材（Unsplash、白黒に加工）。ご本人の写真が届いたら `public/assets/photos/` の `fog`・`pitch`・`summit`（横2000px と スマホ用 `-sm` 横1000px の webp）を差し替え
+- [ ] **トップの写真3枚** — 今は仮の素材（Unsplash、白黒に加工）。ご本人の写真が届いたら `public/assets/photos/` の `summit`（一番上。横2000pxのwebp）と `fog`・`pitch`（横2000px と スマホ用 `-sm` 横1000px の webp）を差し替え
 - [ ] **経営者・一般向けプラン** — 決まったら `public/program/index.html` の「アスリート向けプラン」の下に追加
 
 住所と電話番号は、方針どおりサイトには載せていません（メールのみ）。
@@ -57,7 +57,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 
 ## CSS・JSを変えたとき
 
-各HTMLは `style.css?v=20261207r` のように版番号付きで読み込んでいます。
+各HTMLは `style.css?v=20261207s` のように版番号付きで読み込んでいます。
 CSSやJSを変えたら、4つのHTMLの `?v=` の数字を新しい日付に変えてください
 （古いCSSがブラウザに残って崩れて見えるのを防ぐため）。
 

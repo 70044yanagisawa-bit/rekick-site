@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261207r">
+<link rel="stylesheet" href="/assets/style.css?v=20261207s">
 </head>
 <body>
 
@@ -43,7 +43,9 @@
 <main>
 
 <!-- ヒーロー -->
-<section class="hero">
+<section class="hero hero-photo">
+  <!-- 写真は仮の素材。あとで差し替え（/assets/photos/summit.webp） -->
+  <img class="hero-bg" src="/assets/photos/summit.webp" alt="" width="2000" height="1333" fetchpriority="high" decoding="async">
   <div class="wrap hero-inner">
     <p class="hero-label">メンタルパフォーマンスコーチング</p>
     <h1 class="hero-copy">登りたい山は<wbr>ある。<br>でも、<wbr>足が<wbr>止まっている<wbr>あなたへ。</h1>
@@ -210,11 +212,6 @@
   </div>
 </section>
 
-<!-- 写真（仮の素材。あとでご本人の写真に差し替え） -->
-<figure class="photo-band reveal">
-  <picture><source media="(max-width:700px)" srcset="/assets/photos/summit-sm.webp"><img src="/assets/photos/summit.webp" alt="雲海の上の山並み" loading="lazy" decoding="async" width="2000" height="1333"></picture>
-</figure>
-
 <!-- 申し込み -->
 <section class="section trial" id="trial">
   <div class="wrap trial-inner">
@@ -245,6 +242,6 @@
 
 <a class="fix-cta js-line" href="https://lin.ee/TPSVSPO" target="_blank" rel="noopener">無料トライアル<span>90分</span></a>
 
-<script src="/assets/main.js?v=20261207r" defer></script>
+<script src="/assets/main.js?v=20261207s" defer></script>
 </body>
 </html>

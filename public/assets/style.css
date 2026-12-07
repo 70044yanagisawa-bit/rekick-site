@@ -436,3 +436,22 @@ h2{font-weight:600;letter-spacing:.06em}
 @media (prefers-reduced-motion:reduce){
   .photo-band.reveal img{transform:none;transition:none}
 }
+
+/* ============================================================
+   ファーストビューを写真に（白黒の山＋白い文字）
+   写真は今は仮の素材：/assets/photos/summit.webp を差し替える
+   ============================================================ */
+.hero-photo{background:#2a2624;color:#fff;margin-top:0}
+.hero-photo .hero-bg{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:30% 40%;filter:grayscale(1) brightness(.62) contrast(.95);z-index:0}
+.hero-photo::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(18,12,10,.45) 0%,rgba(18,12,10,.15) 60%,rgba(18,12,10,0) 100%)}
+.hero-photo .hero-inner{position:relative;z-index:1}
+.hero-photo .hero-label{color:rgba(255,255,255,.78)}
+.hero-photo .hero-copy{color:#fff}
+.hero-photo .hero-mission{color:#fff;border-bottom-color:rgba(255,255,255,.55)}
+.hero-photo .hero-lead{color:rgba(255,255,255,.82)}
+.hero-photo .hero-note{color:rgba(255,255,255,.7)}
+.hero-photo+section::before{display:none}
+@media (max-width:700px){
+  .hero-photo .hero-bg{object-position:24% 50%}
+  .hero-photo::after{background:rgba(18,12,10,.28)}
+}

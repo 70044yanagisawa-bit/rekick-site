@@ -35,8 +35,9 @@ const trial = document.getElementById("trial");
 const onScroll = () => {
   const y = window.scrollY;
   header.classList.toggle("scrolled", y > 8);
-  const trialTop = trial.getBoundingClientRect().top;
-  fix.classList.toggle("show", y > hero.offsetHeight * 0.7 && trialTop > window.innerHeight);
+  const trialTop = trial ? trial.getBoundingClientRect().top : Infinity;
+  const start = hero ? hero.offsetHeight * 0.7 : 240; // トップはヒーローを過ぎてから、下層ページは少し進んでから
+  fix.classList.toggle("show", y > start && trialTop > window.innerHeight);
 };
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();

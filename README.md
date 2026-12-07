@@ -2,11 +2,15 @@
 
 公開URL: https://rekick.site/ （Cloudflareのアカウント: Rekick.ht@gmail.com）
 
-元プロサッカー選手・畠中佑樹による、1対1のメンタルパフォーマンスコーチング「REKICK」の1ページサイトです。
+元プロサッカー選手・畠中佑樹による、1対1のメンタルパフォーマンスコーチング「REKICK」のサイトです（トップ／プログラム／note の3ページ）。
 静的HTML／CSS／JavaScriptだけで作っています。ビルド不要、バックエンドなし。Cloudflare Workers（静的アセット配信）で公開します。
 
 ```
-public/index.html          ページ本体（文章はここを直接編集）
+public/index.html          トップページ（文章はここを直接編集）
+public/program/index.html  2ページ目：伴走の中身とアスリート向けプラン
+public/note/index.html     noteの記事一覧ページ
+public/assets/note-data.js noteページに並べる記事のリスト（ここに書き足す）
+public/assets/note/        noteカードのイメージ画像を置くフォルダ
 public/assets/style.css    デザイン（色は先頭の :root にまとめてある）
 public/assets/main.js      LINEのURL・メニュー開閉・スクロール表示
 public/assets/hatanaka.webp  代表の写真
@@ -20,10 +24,33 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 ## 公開前に埋めるところ（`TODO` で検索）
 
 - [ ] **LINE公式アカウントのURL** — `public/assets/main.js` の先頭 `LINE_URL`。ここに入れるだけで、サイト内の申し込みボタンがすべてLINEにつながります
-- [ ] **料金** — 載せると決まったら、各プランの回数の下に `<p class="plan-price">…<small>円（税込）</small></p>` を追加（デザインは用意済み）
-- [ ] **経営者・一般向けプラン** — 決まったら「アスリート向けプラン」の下に追加
+- [ ] **noteのプロフィールURLと記事** — `public/assets/note-data.js`（下の「noteの記事を足す」）
+- [ ] **料金** — 載せると決まったら、`public/program/index.html` の各プランの回数の下に `<p class="plan-price">…<small>円（税込）</small></p>` を追加（デザインは用意済み）
+- [ ] **経営者・一般向けプラン** — 決まったら `public/program/index.html` の「アスリート向けプラン」の下に追加
 
 住所と電話番号は、方針どおりサイトには載せていません（メールのみ）。
+
+## noteの記事を足す
+
+1. イメージ画像を `public/assets/note/` に置く（横長 1280×670 くらい。noteの見出し画像と同じ比率）
+2. `public/assets/note-data.js` の `NOTE_ARTICLES` に1件足す（新しい記事を上に）
+
+```js
+{
+  url: "https://note.com/xxxx/n/xxxxxxxx",
+  image: "/assets/note/2026-12-01.jpg",
+  text: "ここにひと言",
+  date: "2026.12.01",
+},
+```
+
+記事が0件のあいだは「記事を準備しています。」と表示されます。
+`NOTE_PROFILE_URL` を入れると「noteですべての記事を見る」ボタンが出ます。
+
+## ヘッダー・フッターを直すとき
+
+3ページとも同じヘッダー・フッターをそれぞれのHTMLに書いています。メニューやフッターを変えるときは、
+`index.html`・`program/index.html`・`note/index.html` の3つを同じように直してください。
 
 ## 表記のルール（事業説明より）
 

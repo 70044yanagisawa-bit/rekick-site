@@ -57,7 +57,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 
 ## CSS・JSを変えたとき
 
-各HTMLは `style.css?v=20261207w` のように版番号付きで読み込んでいます。
+各HTMLは `style.css?v=20261207x` のように版番号付きで読み込んでいます。
 CSSやJSを変えたら、4つのHTMLの `?v=` の数字を新しい日付に変えてください
 （古いCSSがブラウザに残って崩れて見えるのを防ぐため）。
 

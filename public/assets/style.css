@@ -528,3 +528,6 @@ main>section.zero::before{display:none}
   .door-photo{margin-bottom:28px}
   .door h3{font-size:21px}
 }
+
+/* フッターは薄いグレーの面に */
+.site-footer{background:#f3f3f2;border-top:0}

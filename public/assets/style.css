@@ -580,7 +580,6 @@ main>section.zero::before{display:none}
 /* 代表の写真を縦長に（4:5） */
 .profile-photo img{aspect-ratio:4/5;height:auto;object-fit:cover;object-position:50% 30%}
 
-/* メディア出演：YouTubeのサムネイル付きリンク */
 
 /* 代表ページ「一人の人。」：下線をやめて、文字の大きさで見せる */
 .statement-quote .statement-main em{display:block;margin-top:20px;background:none;font-size:clamp(56px,9vw,112px);line-height:1.2;letter-spacing:.06em}

@@ -89,7 +89,7 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 .flow li:not(:last-child)::after{content:"";position:absolute;right:-15px;top:50%;width:10px;height:10px;border-top:1px solid var(--sub);border-right:1px solid var(--sub);transform:translateY(-50%) rotate(45deg);z-index:2}
 .flow p{margin-top:12px;font-family:var(--mincho);font-size:16px;line-height:1.9}
 .flow li:last-child{background:var(--ink);color:#fff;border-color:var(--ink)}
-.flow li:last-child .num{color:#d7a79e}
+.flow li:last-child .num{color:rgba(255,255,255,.7)}
 
 /* プログラム */
 .cards{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
@@ -148,7 +148,7 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 .statement-term span{color:var(--ink);font-weight:700;font-size:1.5em;letter-spacing:.05em}
 .statement-sub{margin-top:36px;font-family:var(--mincho);font-size:clamp(17px,2vw,22px);letter-spacing:.07em;color:var(--sub)}
 .statement-main{margin-top:20px;font-family:var(--mincho);font-weight:700;font-size:clamp(30px,5vw,58px);line-height:1.6;letter-spacing:.05em}
-.statement-main em{font-style:normal;background:linear-gradient(transparent 72%,rgba(122,51,40,.18) 72%,rgba(122,51,40,.18) 92%,transparent 92%)}
+.statement-main em{font-style:normal;background:linear-gradient(transparent 72%,rgba(0,0,0,.08) 72%,rgba(0,0,0,.08) 92%,transparent 92%)}
 
 /* トップのプログラム入口 */
 .teaser-points{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
@@ -201,7 +201,7 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 .split .teaser-points li{padding:22px 0;border-top:1px solid var(--line)}
 /* 文頭のチェック印（アクセント色の細い丸＋チェック） */
 .split .teaser-points li{display:flex;align-items:flex-start;gap:16px}
-.split .teaser-points li::before{content:"";flex:none;width:24px;height:24px;margin-top:.25em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237a3328' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='11'/%3E%3Cpath d='M7 12.4l3.3 3.2L17 8.8'/%3E%3C/svg%3E") center/contain no-repeat}
+.split .teaser-points li::before{content:"";flex:none;width:24px;height:24px;margin-top:.25em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1a1a' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='11'/%3E%3Cpath d='M7 12.4l3.3 3.2L17 8.8'/%3E%3C/svg%3E") center/contain no-repeat}
 .split .teaser-points li:first-child{border-top-color:var(--ink)}
 .split .link-card{margin-top:32px}
 /* 「対象の方」の見出しは大きく、見出し側の幅を少し広げる */
@@ -374,7 +374,7 @@ h2{font-weight:600;letter-spacing:.06em}
 .worries li,.teaser-points li{font-size:16px}
 .door{background:#fff}
 .flow li{background:#fff}
-.note-img{background:#f3f0ee}
+.note-img{background:#f2f2f2}
 /* 「くわしく読む」などは細い線のボタン */
 .link-card{background-color:transparent;border:1px solid var(--ink);font-size:14px;letter-spacing:.14em;padding:20px 28px}
 .link-card i{width:40px;height:40px}
@@ -384,10 +384,10 @@ h2{font-weight:600;letter-spacing:.06em}
 .trial-sub{color:var(--sub)}
 .site-footer{background:#fff;color:var(--sub);border-top:1px solid var(--line)}
 .site-footer .logo{color:var(--ink)}
-.footer-info dt{color:#a69c97}
+.footer-info dt{color:#8f8f8f}
 .footer-links a,.footer-info a{color:var(--sub)}
 .footer-links a:hover{color:var(--ink)}
-.copy{color:#a69c97}
+.copy{color:#8f8f8f}
 @media (max-width:760px){
   .section{padding:112px 0}
   .section-tight{padding-top:64px}
@@ -412,13 +412,13 @@ h2{font-weight:600;letter-spacing:.06em}
    写真の帯・0円提示（白一色に、写真と大きな文字で山場をつくる）
    写真は今は仮の素材。public/assets/photos/ の同じ名前で差し替える
    ============================================================ */
-.photo-band{position:relative;margin:0;height:min(62vh,620px);min-height:320px;overflow:hidden;background:#e9e6e3}
+.photo-band{position:relative;margin:0;height:min(62vh,620px);min-height:320px;overflow:hidden;background:#e8e8e8}
 .photo-band picture,.photo-band img{display:block;width:100%;height:100%}
 .photo-band img{object-fit:cover;object-position:center 55%;filter:grayscale(1) contrast(.95)}
 .photo-band.reveal{opacity:1;transform:none}
 .photo-band.reveal img{transform:scale(1.06);transition:transform 2.4s cubic-bezier(.2,.6,.2,1)}
 .photo-band.reveal.in img{transform:scale(1)}
-.photo-band-cap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 24px;font-family:var(--mincho);font-weight:600;font-size:clamp(24px,3.4vw,40px);letter-spacing:.14em;color:#fff;text-align:center;word-break:keep-all;overflow-wrap:anywhere;background:rgba(20,12,9,.22)}
+.photo-band-cap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:0 24px;font-family:var(--mincho);font-weight:600;font-size:clamp(24px,3.4vw,40px);letter-spacing:.14em;color:#fff;text-align:center;word-break:keep-all;overflow-wrap:anywhere;background:rgba(14,14,14,.22)}
 
 .photo-pitch img{object-position:center 72%}
 .zero+section::before{display:none}
@@ -436,7 +436,7 @@ h2{font-weight:600;letter-spacing:.06em}
    ============================================================ */
 .hero-photo{background:#2a2624;color:#fff;margin-top:0}
 .hero-photo .hero-bg{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:30% 40%;filter:grayscale(1) brightness(.62) contrast(.95);z-index:0}
-.hero-photo::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(18,12,10,.45) 0%,rgba(18,12,10,.15) 60%,rgba(18,12,10,0) 100%)}
+.hero-photo::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(12,12,12,.45) 0%,rgba(12,12,12,.15) 60%,rgba(12,12,12,0) 100%)}
 .hero-photo .hero-inner{position:relative;z-index:1}
 .hero-photo .hero-label{color:rgba(255,255,255,.78)}
 .hero-photo .hero-copy{color:#fff}
@@ -446,7 +446,7 @@ h2{font-weight:600;letter-spacing:.06em}
 .hero-photo+section::before{display:none}
 @media (max-width:700px){
   .hero-photo .hero-bg{object-position:24% 50%}
-  .hero-photo::after{background:rgba(18,12,10,.28)}
+  .hero-photo::after{background:rgba(12,12,12,.28)}
 }
 
 /* ファーストビューの出方：黒から、山が引きながら見えてくる → そのあと、ごくゆっくり寄り続ける */
@@ -477,10 +477,10 @@ html:not(.no-js) .hero-photo:not(.ready) .hero-inner>*{animation-play-state:paus
    挫折から、這い上がるまで（夜のピッチの写真の上に）
    4つの数字が一段ずつ下がっていき、最後に「契約を勝ち取った」が大きく上がってくる
    ============================================================ */
-.zero{position:relative;overflow:hidden;padding:176px 0 184px;color:#fff;background:#1b1715}
+.zero{position:relative;overflow:hidden;padding:176px 0 184px;color:#fff;background:#161616}
 .zero-bg,.zero-bg img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
 .zero-bg img{object-fit:cover;object-position:center 70%;filter:grayscale(1) brightness(.42)}
-.zero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,10,8,.55) 0%,rgba(14,10,8,.15) 45%,rgba(14,10,8,.6) 100%)}
+.zero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,.15) 45%,rgba(10,10,10,.6) 100%)}
 .zero-inner{position:relative;z-index:1}
 .zero-pre{font-family:var(--mincho);font-size:clamp(15px,1.6vw,18px);letter-spacing:.16em;color:rgba(255,255,255,.72)}
 .zero-falls{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 24px;align-items:start}
@@ -518,7 +518,7 @@ main>section.zero::before{display:none}
 .doors{gap:0 64px;margin-top:96px}
 .door{border:0;padding:0;background:transparent}
 .door::before{display:none}
-.door-photo{margin:0 0 36px;aspect-ratio:4/5;overflow:hidden;background:#e9e6e3}
+.door-photo{margin:0 0 36px;aspect-ratio:4/5;overflow:hidden;background:#e8e8e8}
 .door-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:transform 1.4s cubic-bezier(.2,.6,.2,1)}
 .door:hover .door-photo img{transform:scale(1.03)}
 .door h3{font-size:24px;letter-spacing:.08em;margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid var(--line)}
@@ -582,9 +582,9 @@ main>section.zero::before{display:none}
 
 /* メディア出演：YouTubeのサムネイル付きリンク */
 .media-card{display:block;max-width:420px;text-decoration:none;color:inherit}
-.media-thumb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#e9e6e3}
+.media-thumb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#e8e8e8}
 .media-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.6,.2,1)}
-.media-thumb i{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(20,12,9,.72);transition:background .3s}
+.media-thumb i{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(14,14,14,.72);transition:background .3s}
 .media-thumb i::before{content:"";position:absolute;left:23px;top:18px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}
 .media-card:hover .media-thumb img{transform:scale(1.03)}
 .media-card:hover .media-thumb i{background:var(--ink)}
@@ -657,3 +657,54 @@ main>section.zero::before{display:none}
   .diff{padding:32px 22px;margin-top:48px}
   .six{grid-template-columns:1fr;gap:32px}
 }
+
+/* ===== 白黒に統一（赤系の色をなくす） ===== */
+:root{--ink:#1a1a1a;--sub:#6e6e6e;--line:#e3e3e3;--accent:#1a1a1a}
+
+/* ===== 「できるかもしれない」の4ステップを、登っていく階段に ===== */
+@media (min-width:961px){
+  .flow{grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+  .flow li{padding:28px 22px 28px}
+  .flow li:nth-child(1){margin-top:150px}
+  .flow li:nth-child(2){margin-top:100px}
+  .flow li:nth-child(3){margin-top:50px}
+  .flow li:nth-child(2)::after{display:block}
+  .flow li:not(:last-child)::after{display:none!important}
+  .flow p{font-size:15px;letter-spacing:.05em;line-height:2}
+  .flow-top{flex-direction:column-reverse;align-items:flex-start;gap:14px}
+}
+@media (min-width:701px) and (max-width:960px){
+  .flow li:nth-child(odd){margin-top:56px}
+}
+@media (max-width:700px){
+  .flow li:nth-child(2){margin-left:6%}
+  .flow li:nth-child(3){margin-left:12%}
+  .flow li:nth-child(4){margin-left:18%}
+}
+
+/* ===== やることの4つを、回り続ける円に ===== */
+.cycle-wrap{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.cycle{position:relative;width:100%;max-width:440px;aspect-ratio:1;margin:0 auto}
+.cycle-ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cycle-ring circle{fill:none;stroke:var(--ink);stroke-width:.35}
+.cycle-arrows path{fill:none;stroke:var(--ink);stroke-width:.45;stroke-linecap:round;stroke-linejoin:round}
+.cycle-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;text-align:center;font-family:var(--mincho);font-weight:600;font-size:clamp(15px,1.7vw,18px);line-height:1.8;color:var(--sub);white-space:nowrap}
+.cycle-node{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;width:27%;aspect-ratio:1;border-radius:50%;background:#fff;border:1px solid var(--ink);font-family:var(--mincho);font-weight:600;font-size:clamp(12px,1.4vw,15px);line-height:1.45;letter-spacing:.04em;text-align:center;word-break:keep-all}
+.cycle-node b{font-family:var(--latin);font-weight:500;font-size:1.15em;margin-bottom:2px}
+.cycle-node.n1{left:50%;top:16%;background:var(--ink);color:#fff}
+.cycle-node.n2{left:84%;top:50%}
+.cycle-node.n3{left:50%;top:84%}
+.cycle-node.n4{left:16%;top:50%}
+.cycle-wrap .do4{margin:0;grid-template-columns:1fr;gap:0}
+.cycle-wrap .do4 li{display:grid;grid-template-columns:44px 1fr;column-gap:8px;padding:16px 0;border-top:1px solid var(--line)}
+.cycle-wrap .do4 li:last-child{border-bottom:1px solid var(--line)}
+.cycle-wrap .do4 .num{grid-row:span 2;font-size:20px}
+.cycle-wrap .do4 h3{margin:0 0 2px;font-size:17px}
+@media (max-width:700px){
+  .cycle-wrap{grid-template-columns:1fr;gap:36px}
+  .cycle{max-width:340px}
+  .cycle-node{width:30%;font-size:12px;letter-spacing:0}
+  .cycle-wrap .do4 li{padding:14px 0}
+  .cycle-wrap .do4 li:first-child{border-top-color:var(--line)}
+}
+@media (min-width:1200px){.flow{margin-left:-40px;margin-right:-40px}}

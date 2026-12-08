@@ -709,34 +709,25 @@ main>section.zero::before{display:none}
 }
 @media (min-width:1200px){.flow{margin-left:-40px;margin-right:-40px}}
 
-/* ===== 0円セクション：見やすく（案A・B・C） ===== */
-.zero-a .zero-bg img,.zero-b .zero-bg img,.zero-c .zero-bg img{filter:grayscale(1) brightness(.3) blur(3px);transform:scale(1.04)}
-.zero-a .zf-num,.zero-b .zf-num,.zero-c .zf-num{color:#fff}
-.zero-a .zf-label,.zero-b .zf-label,.zero-c .zf-label{margin-top:10px;font-size:15px;color:rgba(255,255,255,.86)}
-.zero-a .zero-falls li,.zero-b .zero-falls li,.zero-c .zero-falls li{border-top-color:rgba(255,255,255,.5)}
-.zero-a .is-zero .zf-num,.zero-c .is-zero .zf-num{font-size:clamp(60px,7.4vw,92px);line-height:1.05}
-.zero-a .zero-pre,.zero-b .zero-pre,.zero-c .zero-pre{color:rgba(255,255,255,.9)}
-.zero-a .zero-voice cite,.zero-b .zero-voice cite,.zero-c .zero-voice cite{font-size:14px;color:rgba(255,255,255,.8)}
-/* 案B：上から読む記録表 */
+/* ===== 0円セクション：上から読む記録表。1行ずつ流れて出て、0円は一拍おいて ===== */
+.zero-b .zero-bg img{filter:grayscale(1) brightness(.3) blur(3px);transform:scale(1.04)}
+.zero-b .zero-pre{color:rgba(255,255,255,.9)}
+.zero-b .zero-voice cite{font-size:14px;color:rgba(255,255,255,.8)}
 .zero-b .zero-falls{grid-template-columns:1fr;max-width:640px;gap:0}
 .zero-b .zero-falls li{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-top:0!important;padding:18px 0;border-top:1px solid rgba(255,255,255,.4)}
 .zero-b .zero-falls li:nth-child(3){border-bottom:1px solid rgba(255,255,255,.4)}
-.zero-b .zf-num{font-size:clamp(36px,4.2vw,52px);order:2;text-align:right}
+.zero-b .zf-num{order:2;text-align:right;font-size:clamp(36px,4.2vw,52px);color:#fff}
 .zero-b .zf-label{margin:0;font-family:var(--mincho);font-size:clamp(16px,1.8vw,20px);letter-spacing:.14em;color:#fff}
 .zero-b .zero-falls li.is-zero{margin-top:64px!important;padding:0;border:0;display:block}
 .zero-b .is-zero .zf-num{font-size:clamp(88px,13vw,160px);line-height:1;text-align:left}
 .zero-b .is-zero .zf-label{margin-top:12px}
-/* 案C：0円だけ、一拍おいて出す */
-.zero-c .zero-falls li.reveal{transition-duration:1s}
-.zero-c .zero-falls li:nth-child(2){transition-delay:.5s}
-.zero-c .zero-falls li:nth-child(3){transition-delay:1s}
-.zero-c .zero-falls li.is-zero{transition:opacity 1.4s ease 2s,transform 1.4s cubic-bezier(.16,.84,.3,1) 2s}
-.zero-c .zero-falls li.is-zero.reveal:not(.in){transform:translateY(0) scale(.86);opacity:0}
+.zero-b .zero-falls li.reveal{transform:translateY(-18px);transition:opacity .9s ease,transform .9s ease}
+.zero-b .zero-falls li:nth-child(2){transition-delay:.45s}
+.zero-b .zero-falls li:nth-child(3){transition-delay:.9s}
+.zero-b .zero-falls li.is-zero.reveal{transform:scale(.86);transform-origin:left bottom;transition:opacity 1.4s ease 1.9s,transform 1.4s cubic-bezier(.16,.84,.3,1) 1.9s}
+.zero-b .zero-falls li.reveal.in{transform:none}
 @media (max-width:700px){
-  .zero-a .is-zero .zf-num,.zero-c .is-zero .zf-num{font-size:60px}
   .zero-b .zero-falls li.is-zero{margin-top:48px!important}
   .zero-b .is-zero .zf-num{font-size:96px}
 }
-@media (prefers-reduced-motion:reduce){.zero-c .zero-falls li{transition:none!important}}
-.abc-label{background:#fff;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--mincho);font-weight:600;font-size:18px;text-align:center}
-.abc-label small{display:block;font-family:var(--sans);font-weight:500;font-size:13px;color:var(--sub)}
+@media (prefers-reduced-motion:reduce){.zero-b .zero-falls li{transition:none!important;transform:none!important}}

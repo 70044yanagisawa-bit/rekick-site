@@ -14,7 +14,7 @@ public/assets/note-data.js noteページに並べる記事のリスト（ここ�
 public/assets/note/        noteカードのイメージ画像を置くフォルダ
 public/assets/style.css    デザイン（色は先頭の :root にまとめてある）
 public/assets/main.js      LINEのURL・メニュー開閉・スクロール表示
-public/assets/hatanaka.webp  代表の写真
+public/assets/hatanaka-v2.webp  代表の写真
 public/assets/photos/      トップの一番上の写真（chokai：鳥海山）と、「0円提示」の背景（pitch）・対象の方の写真（athlete・business）。pitch・athlete・business は仮の素材なので同じ名前で差し替え
 public/assets/r-mark.svg   名刺の「R」をもとにした透かし
 public/assets/og.png       SNS・LINEで共有したときの画像（1200×630）

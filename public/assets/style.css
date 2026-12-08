@@ -531,3 +531,25 @@ main>section.zero::before{display:none}
 
 /* フッターは薄いグレーの面に */
 .site-footer{background:#f3f3f2;border-top:0}
+
+/* 0円提示のときの、本人のひと言 */
+.zero-voice{margin:96px 0 0;padding:0;max-width:30em}
+.zero-voice p{font-family:var(--mincho);font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.8;letter-spacing:.08em;color:#fff;word-break:keep-all;overflow-wrap:anywhere}
+.zero-voice cite{display:block;margin-top:16px;font-style:normal;font-size:13px;letter-spacing:.14em;color:rgba(255,255,255,.62)}
+.zero-voice cite::before{content:"— "}
+.zero-voice+.zero-turn{margin-top:96px}
+
+/* 代表：昔の自分へのひと言 */
+.self-note{margin:40px 0 0;padding:28px 0 4px;border-top:1px solid var(--line)}
+.self-note-label{font-size:13px;color:var(--sub);letter-spacing:.12em}
+.self-note-main{margin-top:12px;font-family:var(--mincho);font-weight:700;font-size:clamp(24px,2.8vw,32px);line-height:1.6;letter-spacing:.08em;color:var(--ink)}
+
+/* これまでの歩み：本人のひと言 */
+.story .story-voice{margin-top:14px;padding-left:16px;border-left:1px solid var(--ink);font-family:var(--mincho);font-weight:600;font-size:16px;line-height:1.9;color:var(--ink)}
+.career a{color:inherit;text-underline-offset:4px}
+@media (max-width:700px){
+  .zero-voice{margin-top:72px}
+  .zero-voice+.zero-turn{margin-top:72px}
+  .zero-voice p{font-size:21px}
+  .self-note-main{font-size:24px}
+}

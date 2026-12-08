@@ -594,3 +594,7 @@ main>section.zero::before{display:none}
 /* 代表ページ「一人の人。」：下線をやめて、文字の大きさで見せる */
 .statement-quote .statement-main em{display:block;margin-top:20px;background:none;font-size:clamp(56px,9vw,112px);line-height:1.2;letter-spacing:.06em}
 @media (max-width:700px){.statement-quote .statement-main em{font-size:52px;margin-top:14px}}
+
+/* トップ「クリアな自分に戻れる」：下線をやめて、ここだけ大きく1行に */
+#buremai .statement-main em{display:block;margin:10px 0 6px;background:none;font-size:clamp(40px,7.4vw,88px);line-height:1.35;letter-spacing:.04em}
+@media (max-width:700px){#buremai .statement-main em{font-size:44px;line-height:1.4}}

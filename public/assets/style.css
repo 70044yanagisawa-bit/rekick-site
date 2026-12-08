@@ -557,3 +557,25 @@ main>section.zero::before{display:none}
 /* 一番上の写真：鳥海山（鳥海湖が見える位置で切り抜く） */
 .hero-photo .hero-bg{object-position:50% 68%}
 @media (max-width:700px){.hero-photo .hero-bg{object-position:38% 70%}}
+
+/* 改行の調整：1文字だけ・かっこだけが次の行に落ちないように */
+.zero-voice{max-width:none}
+.faq summary,.link-card span{word-break:keep-all;overflow-wrap:anywhere}
+.nav a{white-space:nowrap}
+.facts dt{white-space:nowrap}
+@media (min-width:701px) and (max-width:960px){
+  .nav{gap:18px;font-size:13px}
+  .nav a:not(.btn){letter-spacing:.04em}
+  .nav .btn-sm{padding-left:18px;padding-right:18px}
+}
+@media (max-width:700px){
+  .facts div{gap:16px}
+  .facts dd{text-align:right}
+}
+@media (max-width:360px){
+  .link-card span{letter-spacing:.04em}
+  .zero-voice p{font-size:19px}
+}
+
+/* 代表の写真を縦長に（4:5） */
+.profile-photo img{aspect-ratio:4/5;height:auto;object-fit:cover;object-position:50% 30%}

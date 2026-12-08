@@ -590,3 +590,7 @@ main>section.zero::before{display:none}
 .media-card:hover .media-thumb i{background:var(--ink)}
 .media-src{display:block;margin-top:14px;font-size:12px;letter-spacing:.12em;color:var(--sub);font-family:var(--sans)}
 .media-title{display:block;margin-top:4px;font-size:15px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere}
+
+/* 代表ページ「一人の人。」：下線をやめて、文字の大きさで見せる */
+.statement-quote .statement-main em{display:block;margin-top:20px;background:none;font-size:clamp(56px,9vw,112px);line-height:1.2;letter-spacing:.06em}
+@media (max-width:700px){.statement-quote .statement-main em{font-size:52px;margin-top:14px}}

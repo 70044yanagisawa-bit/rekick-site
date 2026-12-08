@@ -553,3 +553,7 @@ main>section.zero::before{display:none}
   .zero-voice p{font-size:21px}
   .self-note-main{font-size:24px}
 }
+
+/* 一番上の写真：鳥海山（鳥海湖が見える位置で切り抜く） */
+.hero-photo .hero-bg{object-position:50% 68%}
+@media (max-width:700px){.hero-photo .hero-bg{object-position:38% 70%}}

@@ -799,7 +799,6 @@ main>section.zero::before{display:none}
 }
 /* ④ 写真の後ろにネイビーの面をずらして置く */
 [data-theme="navy"] .door-photo{box-shadow:20px 20px 0 var(--navy)}
-[data-theme="navy"] .door:nth-child(2) .door-photo{box-shadow:-20px 20px 0 var(--navy)}
 [data-theme="navy"] .profile-photo{isolation:isolate}
 [data-theme="navy"] .profile-photo::before{inset:24px -24px -24px 24px;border:0;background:var(--navy)}
 @media (max-width:700px){

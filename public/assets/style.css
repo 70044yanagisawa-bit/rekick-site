@@ -768,3 +768,11 @@ main>section.zero::before{display:none}
 [data-theme="navy"] .site-footer :is(.footer-links a,.footer-info a){color:rgba(255,255,255,.85)}
 [data-theme="navy"] .site-footer .footer-links a:hover{color:#fff}
 [data-theme="navy"] .site-footer :is(.footer-info dt,.copy){color:rgba(255,255,255,.55)}
+
+/* ===== トップの「なぜ、REKICKをつくったのか」（短く。全文は代表のページ） ===== */
+.why-short-inner{max-width:760px;text-align:center}
+.why-short-label{font-family:var(--mincho);font-size:clamp(15px,1.6vw,18px);letter-spacing:.14em;color:var(--sub)}
+.why-short .why-key{margin:24px 0 16px!important}
+.why-short-sub{color:var(--sub)}
+.why-short .link-card{max-width:440px;margin:40px auto 0;text-align:left}
+@media (max-width:700px){.why-short-inner{text-align:left}.why-short .link-card{margin-top:32px}}

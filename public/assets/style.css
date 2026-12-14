@@ -751,8 +751,8 @@ main>section.zero::before{display:none}
 [data-theme="navy"] .diff{background:#eef1f5}
 [data-theme="navy"] .menu-btn span:not(.sr){background:var(--navy)}
 /* 一番上の写真に、ほんの少しネイビーを重ねる */
-[data-theme="navy"] .hero-photo::after{background:linear-gradient(rgba(6,39,65,.22),rgba(6,39,65,.22)),linear-gradient(90deg,rgba(12,12,12,.45) 0%,rgba(12,12,12,.15) 60%,rgba(12,12,12,0) 100%)}
-@media (max-width:700px){[data-theme="navy"] .hero-photo::after{background:linear-gradient(rgba(6,39,65,.22),rgba(6,39,65,.22)),rgba(12,12,12,.28)}}
+[data-theme="navy"] .hero-photo::after{background:linear-gradient(rgba(6,39,65,.1),rgba(6,39,65,.1)),linear-gradient(90deg,rgba(12,12,12,.45) 0%,rgba(12,12,12,.15) 60%,rgba(12,12,12,0) 100%)}
+@media (max-width:700px){[data-theme="navy"] .hero-photo::after{background:linear-gradient(rgba(6,39,65,.1),rgba(6,39,65,.1)),rgba(12,12,12,.28)}}
 /* 面：「ブレない」とは */
 [data-theme="navy"] #buremai{background:var(--navy);border:0;color:#fff}
 [data-theme="navy"] #buremai .statement-term,[data-theme="navy"] #buremai .statement-sub{color:rgba(255,255,255,.72)}

@@ -721,3 +721,9 @@ main>section.zero::before{display:none}
   .zero-b .is-zero .zf-num{font-size:96px}
 }
 @media (prefers-reduced-motion:reduce){.zero-b .zero-falls li{transition:none!important;transform:none!important}}
+
+/* ===== 正式ロゴ（画像） ===== */
+.logo-img{display:inline-flex;align-items:center;line-height:0}
+.logo-img img{display:block;height:40px;width:auto}
+.logo-foot img{height:104px}
+@media (max-width:700px){.logo-img img{height:34px}.logo-foot img{height:88px}}

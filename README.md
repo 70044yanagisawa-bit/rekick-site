@@ -12,13 +12,14 @@ public/profile/index.html  代表について：これまでの歩みと経歴
 public/note/index.html     noteの記事一覧ページ
 public/assets/note-data.js noteページに並べる記事のリスト（ここに書き足す）
 public/assets/note/        noteカードのイメージ画像を置くフォルダ
-public/assets/style.css    デザイン（色は先頭の :root にまとめてある）
+public/assets/style.css    デザイン（色は先頭の :root と、末尾の [data-theme="navy"] にまとめてある）
 public/assets/main.js      LINEのURL・メニュー開閉・スクロール表示
 public/assets/hatanaka-v3.webp  代表の写真
 public/assets/photos/      トップの一番上の写真（chokai：鳥海山）と、「0円提示」の背景（pitch）・対象の方の写真（athlete・business）。pitch・athlete・business は仮の素材なので同じ名前で差し替え
 public/assets/r-mark.svg   名刺の「R」をもとにした透かし
 public/assets/og.png       SNS・LINEで共有したときの画像（1200×630）
-public/favicon.svg         タブのアイコン
+public/assets/logo/         正式ロゴ（PUL.DESIGN制作）。横組ネイビー（ヘッダー）・縦組白（フッター）・背景のRマーク
+public/favicon.png          タブのアイコン（盾のRマーク）。public/apple-touch-icon.png はスマホのホーム画面用
 public/_headers            キャッシュとセキュリティヘッダー
 wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ）
 ```
@@ -56,7 +57,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 
 ## CSS・JSを変えたとき
 
-各HTMLは `style.css?v=20261214g` のように版番号付きで読み込んでいます。
+各HTMLは `style.css?v=20261214h` のように版番号付きで読み込んでいます。
 CSSやJSを変えたら、4つのHTMLの `?v=` の数字を新しい日付に変えてください
 （古いCSSがブラウザに残って崩れて見えるのを防ぐため）。
 

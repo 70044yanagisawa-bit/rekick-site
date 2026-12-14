@@ -818,3 +818,9 @@ main>section.zero::before{display:none}
 
 /* ===== 一番上「揺らいでも、ブレない人をつくる」の下線をなくす ===== */
 .hero-mission,.hero-photo .hero-mission{border-bottom:0;padding-bottom:0}
+
+/* ===== 飾りの線をなくす（ボタン横線・名前／カード見出しの下線・小見出しの横線） ===== */
+.btn::after{display:none}
+.profile-name{border-bottom:0;padding-bottom:0}
+.door h3{border-bottom:0;padding-bottom:0}
+.sub-h::after{display:none}

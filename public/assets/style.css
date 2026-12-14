@@ -727,3 +727,44 @@ main>section.zero::before{display:none}
 .logo-img img{display:block;height:40px;width:auto}
 .logo-foot img{height:104px}
 @media (max-width:700px){.logo-img img{height:34px}.logo-foot img{height:88px}}
+
+/* ===== ネイビーのテーマ（<html data-theme="navy">） ===== */
+[data-theme="navy"]{--navy:#062741;--accent:#062741;--sub:#5e6673;--line:#dde1e7}
+[data-theme="navy"] :is(h1,h2,h3){color:var(--navy)}
+[data-theme="navy"] :is(.not-weak-main,.why-key,.cause-key,.diff-main,.six-key,.self-note-main,.statement-main,.statement-term span,.why-place strong,.center-note,.cycle-center,.profile-name){color:var(--navy)}
+/* ボタン・カード・線 */
+[data-theme="navy"] .btn:not(.js-line):not(.btn-line){background-color:var(--navy);border-color:var(--navy)}
+[data-theme="navy"] .btn:not(.js-line):not(.btn-line):hover{color:var(--navy)}
+[data-theme="navy"] .link-card{border-color:var(--navy);color:var(--navy);background-image:linear-gradient(var(--navy),var(--navy))}
+[data-theme="navy"] .link-card:hover{color:#fff}
+[data-theme="navy"] .link-card i,[data-theme="navy"] .link-card i::before{border-color:var(--navy)}
+[data-theme="navy"] .link-card:hover i,[data-theme="navy"] .link-card:hover i::before{border-color:#fff}
+[data-theme="navy"] :is(.do4 li,.card,.teaser-points li,.split .teaser-points li:first-child,.cycle-wrap .do4 li:first-child){border-top-color:var(--navy)}
+[data-theme="navy"] .split .teaser-points li::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23062741' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='11'/%3E%3Cpath d='M7 12.4l3.3 3.2L17 8.8'/%3E%3C/svg%3E")}
+[data-theme="navy"] .worries li::before,[data-theme="navy"] .notfit li::before{background:var(--navy)}
+[data-theme="navy"] .flow li:last-child{background:var(--navy);border-color:var(--navy)}
+[data-theme="navy"] .flow-icon{color:var(--navy)}
+[data-theme="navy"] .flow li:last-child .flow-icon{color:#fff}
+[data-theme="navy"] .cycle-node{border-color:var(--navy);color:var(--navy)}
+[data-theme="navy"] .cycle-node.n1{background:var(--navy);color:#fff}
+[data-theme="navy"] .cycle-ring circle,[data-theme="navy"] .cycle-arrows path{stroke:var(--navy)}
+[data-theme="navy"] .diff{background:#eef1f5}
+[data-theme="navy"] .menu-btn span:not(.sr){background:var(--navy)}
+/* 一番上の写真に、ほんの少しネイビーを重ねる */
+[data-theme="navy"] .hero-photo::after{background:linear-gradient(90deg,rgba(6,39,65,.55) 0%,rgba(6,39,65,.22) 60%,rgba(6,39,65,.06) 100%)}
+@media (max-width:700px){[data-theme="navy"] .hero-photo::after{background:rgba(6,39,65,.34)}}
+/* 面：「ブレない」とは */
+[data-theme="navy"] #buremai{background:var(--navy);border:0;color:#fff}
+[data-theme="navy"] #buremai .statement-term,[data-theme="navy"] #buremai .statement-sub{color:rgba(255,255,255,.72)}
+[data-theme="navy"] #buremai .statement-term span,[data-theme="navy"] #buremai .statement-main{color:#fff}
+/* 面：申し込み */
+[data-theme="navy"] .trial{background:var(--navy);color:#fff}
+[data-theme="navy"] .trial h2{color:#fff}
+[data-theme="navy"] .trial :is(.lead,.trial-sub,.trial-do-note,.trial-steps small){color:rgba(255,255,255,.72)}
+[data-theme="navy"] .trial :is(.trial-do li,.trial-steps li){border-color:rgba(255,255,255,.22)}
+[data-theme="navy"] .trial .trial-do li::before,[data-theme="navy"] .trial .trial-steps span{color:#9fb4c9}
+/* 面：フッター */
+[data-theme="navy"] .site-footer{background:var(--navy);color:rgba(255,255,255,.78)}
+[data-theme="navy"] .site-footer :is(.footer-links a,.footer-info a){color:rgba(255,255,255,.85)}
+[data-theme="navy"] .site-footer .footer-links a:hover{color:#fff}
+[data-theme="navy"] .site-footer :is(.footer-info dt,.copy){color:rgba(255,255,255,.55)}

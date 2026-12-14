@@ -810,3 +810,8 @@ main>section.zero::before{display:none}
 }
 [data-theme="navy"] :is(.section-gray,.words,.page-head,.statement-quote){background:transparent}
 [data-theme="navy"] #for .bg-word{opacity:.045}
+
+/* ===== 一番上の山の写真：カラー ===== */
+.hero-photo .hero-bg-color{filter:brightness(.8) saturate(.92) contrast(1.02)}
+[data-theme="navy"] .hero-photo:has(.hero-bg-color)::after{background:linear-gradient(90deg,rgba(6,22,38,.62) 0%,rgba(6,22,38,.3) 55%,rgba(6,22,38,.08) 100%)}
+@media (max-width:700px){[data-theme="navy"] .hero-photo:has(.hero-bg-color)::after{background:linear-gradient(180deg,rgba(6,22,38,.35) 0%,rgba(6,22,38,.55) 100%)}}

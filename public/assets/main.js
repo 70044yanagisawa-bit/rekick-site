@@ -59,3 +59,17 @@ if (heroPhoto) {
   if (bg.complete) go();
   else { bg.addEventListener("load", go); bg.addEventListener("error", go); setTimeout(go, 3000); }
 }
+
+// 背景のRマーク：スクロールに合わせて少しだけ動かす（奥行き）
+const bgMark = document.querySelector(".bg-mark");
+if (bgMark && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  let ticking = false;
+  const moveMark = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight || 1;
+    bgMark.style.transform = `translateY(${(90 - (window.scrollY / max) * 180).toFixed(1)}px)`;
+    ticking = false;
+  };
+  window.addEventListener("scroll", () => {
+    if (!ticking) { requestAnimationFrame(moveMark); ticking = true; }
+  }, { passive: true });
+}

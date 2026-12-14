@@ -779,3 +779,34 @@ main>section.zero::before{display:none}
 .why-short-sub{color:var(--sub)}
 .why-short .link-card{max-width:440px;margin:40px auto 0;text-align:left}
 @media (max-width:700px){.why-short-inner{text-align:left}.why-short .link-card{margin-top:32px}}
+
+/* ===== 奥行き（参考：背景にロゴ・紙のような白・奥の英字・ずらした面・縦書き） ===== */
+.bg-mark,.bg-word,.v-label{display:none}
+[data-theme="navy"]{--bg:#f3f5f8;--gray:transparent}
+[data-theme="navy"] body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .03 0 0 0 0 .14 0 0 0 0 .25 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E")}
+[data-theme="navy"] .site-header{background:rgba(243,245,248,.88)}
+[data-theme="navy"] .page-head,[data-theme="navy"] .statement-quote{background:transparent}
+/* ① 背景に大きなRマーク（固定。スクロールで少しだけ動く） */
+[data-theme="navy"] .bg-mark{display:block;position:fixed;left:50%;top:50%;width:min(78vmin,720px);aspect-ratio:813/900;margin:calc(min(78vmin,720px)*-.5535) 0 0 calc(min(78vmin,720px)*-.5);background:url("/assets/logo/mark-bg.webp") center/contain no-repeat;opacity:.035;z-index:-1;pointer-events:none;will-change:transform}
+/* ③ 見出しの後ろの大きな英字 */
+[data-theme="navy"] .section>.wrap{position:relative;z-index:1}
+[data-theme="navy"] .bg-word{display:block;position:absolute;z-index:0;top:56px;right:-.06em;font-family:var(--latin);font-weight:500;font-size:clamp(72px,13vw,200px);line-height:.9;letter-spacing:.02em;color:var(--navy);opacity:.06;white-space:nowrap;pointer-events:none;user-select:none}
+[data-theme="navy"] #for .bg-word{white-space:normal;width:9em;text-align:right;font-size:clamp(64px,10vw,150px)}
+/* ⑤ 縦書きの小さなラベル（PCだけ） */
+@media (min-width:1180px){
+  [data-theme="navy"] .v-label{display:block;position:absolute;z-index:1;top:128px;left:calc(50% - var(--w)/2 - 72px);writing-mode:vertical-rl;font-family:var(--mincho);font-size:13px;letter-spacing:.32em;color:var(--sub)}
+  [data-theme="navy"] .v-label::before{content:"";display:inline-block;width:1px;height:48px;margin-bottom:14px;background:var(--navy);vertical-align:top}
+}
+/* ④ 写真の後ろにネイビーの面をずらして置く */
+[data-theme="navy"] .door-photo{box-shadow:20px 20px 0 var(--navy)}
+[data-theme="navy"] .door:nth-child(2) .door-photo{box-shadow:-20px 20px 0 var(--navy)}
+[data-theme="navy"] .profile-photo{isolation:isolate}
+[data-theme="navy"] .profile-photo::before{inset:24px -24px -24px 24px;border:0;background:var(--navy)}
+@media (max-width:700px){
+  [data-theme="navy"] .bg-word{top:36px;font-size:72px}
+  [data-theme="navy"] #for .bg-word{font-size:56px;width:7em}
+  [data-theme="navy"] .door-photo,[data-theme="navy"] .door:nth-child(2) .door-photo{box-shadow:12px 12px 0 var(--navy)}
+  [data-theme="navy"] .profile-photo::before{inset:14px -14px -14px 14px}
+}
+[data-theme="navy"] :is(.section-gray,.words,.page-head,.statement-quote){background:transparent}
+[data-theme="navy"] #for .bg-word{opacity:.045}

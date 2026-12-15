@@ -842,3 +842,15 @@ main>section.zero::before{display:none}
   [data-theme="navy"] .hero-photo:has(.hero-bg-color)::after{background:linear-gradient(180deg,rgba(6,22,38,.55) 0%,rgba(6,22,38,.62) 70%,rgba(6,22,38,.5) 100%)}
   .hero-photo .hero-lead{font-size:15px}
 }
+
+/* ===== ファーストビューの出方：ブラー（ぼやけた状態から、ピントが合うように現れる） ===== */
+.hero-photo::before{animation:heroDark 1.4s cubic-bezier(.4,0,.2,1) .1s both}
+.hero-photo .hero-bg{animation:fvBlurBg 2.4s cubic-bezier(.25,.8,.25,1) .1s both;transform:scale(1.06)}
+.hero-photo .hero-inner>*{animation-name:fvBlur;animation-duration:1.4s;animation-timing-function:cubic-bezier(.25,.8,.25,1)}
+@keyframes fvBlurBg{from{filter:blur(28px) brightness(.8) saturate(.92) contrast(1.02)}to{filter:blur(0) brightness(.8) saturate(.92) contrast(1.02)}}
+@keyframes fvBlur{from{opacity:0;filter:blur(14px)}to{opacity:1;filter:blur(0)}}
+@media (prefers-reduced-motion:reduce){
+  .hero-photo::before{display:none}
+  .hero-photo .hero-bg{animation:none;transform:none}
+  .hero-photo .hero-inner>*{animation:none}
+}

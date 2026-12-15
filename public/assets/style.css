@@ -831,3 +831,14 @@ main>section.zero::before{display:none}
 .door-photo{aspect-ratio:2/1;margin-bottom:32px}
 .door:nth-child(1) .door-photo img{object-position:50% 50%}
 .door:nth-child(2) .door-photo img{object-position:50% 48%}
+
+/* ===== 一番上の文字を読みやすく（文字の後ろを少し暗く・うっすら影・本文を大きく） ===== */
+[data-theme="navy"] .hero-photo:has(.hero-bg-color)::after{background:linear-gradient(90deg,rgba(6,22,38,.74) 0%,rgba(6,22,38,.5) 45%,rgba(6,22,38,.12) 100%)}
+.hero-photo :is(.hero-label,.hero-copy,.hero-mission,.hero-lead,.hero-note){text-shadow:0 0 18px rgba(4,14,26,.55),0 1px 2px rgba(4,14,26,.45)}
+.hero-photo .hero-label{color:rgba(255,255,255,.9)}
+.hero-photo .hero-lead{font-size:16px;font-weight:500;letter-spacing:.06em;color:rgba(255,255,255,.94)}
+.hero-photo .hero-note{font-size:14px;font-weight:500;letter-spacing:.06em;color:rgba(255,255,255,.88)}
+@media (max-width:700px){
+  [data-theme="navy"] .hero-photo:has(.hero-bg-color)::after{background:linear-gradient(180deg,rgba(6,22,38,.55) 0%,rgba(6,22,38,.62) 70%,rgba(6,22,38,.5) 100%)}
+  .hero-photo .hero-lead{font-size:15px}
+}

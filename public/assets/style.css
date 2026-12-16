@@ -924,3 +924,9 @@ main>section.zero::before{display:none}
 .flow-icon.flow-illust{height:120px}
 @media (max-width:700px){.flow-icon.flow-illust{height:96px}}
 .wc-illust{max-height:240px}
+/* 3つの状態：イラスト */
+.states{max-width:none}
+.states-list div{grid-template-columns:120px 15em 1fr;align-items:center}
+.state-illust{width:auto;height:120px;justify-self:center}
+.states-note{max-width:46em}
+@media (max-width:700px){.states-list div{grid-template-columns:84px 1fr;column-gap:16px;row-gap:4px}.state-illust{grid-row:span 2;height:96px}}

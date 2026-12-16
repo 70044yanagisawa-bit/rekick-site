@@ -854,3 +854,6 @@ main>section.zero::before{display:none}
   .hero-photo .hero-bg{animation:none;transform:none}
   .hero-photo .hero-inner>*{animation:none}
 }
+
+/* ===== 「対象の方」見出しの下の一言 ===== */
+.for-sub{margin-top:20px;font-family:var(--mincho);font-size:clamp(17px,1.6vw,20px);letter-spacing:.14em;color:var(--sub)}

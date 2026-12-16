@@ -882,3 +882,16 @@ main>section.zero::before{display:none}
 .states-list div{grid-template-columns:15em 1fr}
 .states-list dt{font-size:17px;letter-spacing:.06em;white-space:nowrap}
 @media (max-width:700px){.states-list div{grid-template-columns:1fr}}
+
+/* ===== 「対象の方」：悩みを2×2のカードに ===== */
+.for-head .for-title{margin:0}
+.for-lead{margin-top:28px;color:var(--sub)}
+.worry-cards{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.worry-cards li{background:#fff;border-radius:6px;padding:44px 44px 48px}
+.worry-cards h3{font-size:clamp(19px,1.7vw,22px);line-height:1.7;letter-spacing:.06em;margin:0 0 20px}
+.worry-cards p{font-size:15px;line-height:2;letter-spacing:.05em;color:var(--sub);margin:0}
+.worry-cards li:nth-child(2){transition-delay:.08s}
+@media (max-width:760px){
+  .worry-cards{grid-template-columns:1fr;gap:16px;margin-top:40px}
+  .worry-cards li{padding:30px 24px 32px}
+}

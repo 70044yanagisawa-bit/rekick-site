@@ -949,3 +949,7 @@ main>section.zero::before{display:none}
   .cycle-center:hover::before{opacity:1;transform:scale(1)}
 }
 @media (prefers-reduced-motion:reduce){.cycle-center,.cycle-center::before{transition:opacity .3s ease}}
+/* ステートとは：伴走の中身と同じ四角いカード（小さめ） */
+.cause-body .state-card{max-width:360px;margin-top:28px;padding:16px 22px}
+.cause-body .state-card i{width:36px;height:36px}
+@media (max-width:700px){.cause-body .state-card{max-width:none;margin-top:24px}}

@@ -857,3 +857,28 @@ main>section.zero::before{display:none}
 
 /* ===== 「対象の方」見出しの下の一言 ===== */
 .for-sub{margin-top:20px;font-family:var(--mincho);font-size:clamp(17px,1.6vw,20px);letter-spacing:.14em;color:var(--sub)}
+
+/* ===== プログラム：STEP0〜4（自己規律を中心に） ===== */
+.cycle-center{color:var(--ink);font-size:clamp(17px,1.9vw,21px);line-height:1.5}
+.cycle-center b{display:block;font-family:var(--latin);font-weight:500;font-size:.72em;letter-spacing:.14em;color:var(--sub);margin-bottom:4px}
+.cycle-center small{display:block;font-size:.62em;font-weight:500;letter-spacing:.12em;color:var(--sub);margin-top:4px}
+.cycle-wrap .do4{grid-template-columns:1fr;gap:0;margin-top:0}
+.cycle-wrap .do4 li{display:grid;grid-template-columns:5.2em 1fr;column-gap:16px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.cycle-wrap .do4 li:first-child{border-top-color:var(--ink)}
+.cycle-wrap .do4 .num{grid-row:span 2;font-family:var(--latin);font-size:13px;letter-spacing:.12em;color:var(--sub)}
+.cycle-wrap .do4 h3{margin:0 0 4px}
+.cycle-wrap .do4 .do-base h3{color:var(--navy,#062741)}
+/* 無意識と、コンフォートゾーン／3つの状態 */
+.mind,.states{margin-top:40px;max-width:46em}
+.mind-key{font-family:var(--mincho);font-weight:600;font-size:clamp(20px,2.2vw,26px);line-height:1.7;margin-bottom:18px}
+.mind p:not(.mind-key),.states-note{color:var(--sub);line-height:2.1}
+.states-list{margin:0}
+.states-list div{display:grid;grid-template-columns:13em 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.states-list div:last-child{border-bottom:1px solid var(--line)}
+.states-list dt{font-family:var(--mincho);font-weight:600;font-size:18px}
+.states-list dd{margin:0;color:var(--sub)}
+.states-note{margin-top:28px}
+@media (max-width:700px){.states-list div{grid-template-columns:1fr;gap:6px;padding:18px 0}}
+.states-list div{grid-template-columns:15em 1fr}
+.states-list dt{font-size:17px;letter-spacing:.06em;white-space:nowrap}
+@media (max-width:700px){.states-list div{grid-template-columns:1fr}}

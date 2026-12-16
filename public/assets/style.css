@@ -895,3 +895,17 @@ main>section.zero::before{display:none}
   .worry-cards{grid-template-columns:1fr;gap:16px;margin-top:40px}
   .worry-cards li{padding:30px 24px 32px}
 }
+/* 悩みカードのイラスト（Loose Drawing、色をネイビー寄りに加工） */
+.worry-cards li{display:grid;grid-template-columns:minmax(0,1fr) 36%;gap:28px;align-items:end}
+.wc-illust{width:100%;height:auto;max-height:220px;object-fit:contain;object-position:right bottom}
+@media (max-width:960px){.worry-cards li{grid-template-columns:minmax(0,1fr) 30%;gap:20px}}
+@media (max-width:760px){.worry-cards li{grid-template-columns:1fr}.wc-illust{width:auto;max-width:56%;max-height:170px;justify-self:end;margin-top:4px}}
+.worry-cards li{grid-template-columns:minmax(0,1fr) 38%;grid-template-areas:"t t" "p i";column-gap:24px;row-gap:0;align-items:start}
+.worry-cards h3{grid-area:t}
+.worry-cards p{grid-area:p}
+.wc-illust{grid-area:i;align-self:end;max-height:200px}
+@media (max-width:960px){.worry-cards li{grid-template-columns:minmax(0,1fr) 34%}}
+@media (max-width:760px){.worry-cards li{grid-template-columns:1fr;grid-template-areas:"t" "p" "i"}}
+.worry-cards p{align-self:start}
+@media (max-width:760px){.wc-illust{width:44%;max-width:none;max-height:150px;margin-top:16px}}
+.worry-cards li{grid-template-rows:auto 1fr}

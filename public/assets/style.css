@@ -915,3 +915,8 @@ main>section.zero::before{display:none}
 .flow-illust img{display:block;height:100%;width:auto;max-width:100%}
 @media (max-width:700px){.flow-icon.flow-illust{height:80px}}
 .plan-exec{margin-top:28px;max-width:40em;color:var(--sub);line-height:2.1}
+
+/* ===== 「ステートとは →」のリンク ===== */
+.cause-body .text-link{display:inline-block;margin-top:14px;font-family:var(--mincho);font-weight:600;font-size:15px;letter-spacing:.08em;color:var(--navy,#062741);text-decoration:none}
+.cause-body .text-link:hover{opacity:.7}
+#states{scroll-margin-top:96px}

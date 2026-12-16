@@ -1,3 +1,9 @@
+/* フォント：サイトで使う文字だけに絞った自前ファイル（tools/subset-fonts.py で作成） */
+@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/shippori-500.woff2") format("woff2")}
+@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/shippori-600.woff2") format("woff2")}
+@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:700;font-display:swap;src:url("/assets/fonts/shippori-700.woff2") format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/cormorant-500.woff2") format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/cormorant-600.woff2") format("woff2")}
 /* =========================================================
    REKICK — 白一色と広い余白。見出しは明朝、本文は游ゴシック
    色はここにまとめています。アクセント（--accent）は細い線と番号だけに使う。
@@ -961,3 +967,6 @@ main>section.zero::before{display:none}
 @media (hover:none) and (prefers-reduced-motion:reduce){
   .cycle-center::before{animation:none;opacity:1;transform:none}
 }
+/* 軽量化：ざらつきは画像で（毎回の描画計算をなくす）、ヘッダーのぼかしも外す */
+[data-theme="navy"] body{background-image:url("/assets/grain.webp");background-size:200px 200px}
+.site-header,[data-theme="navy"] .site-header{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(243,245,248,.95)}

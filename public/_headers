@@ -1,7 +1,15 @@
+# 全ページ共通のセキュリティ設定
+# 一度見た人は、以後かならず https で開く（http のまま開かれるのを防ぐ）
+# 他のサイトの中に埋め込まれて、なりすまし（クリックジャッキング）に使われるのを防ぐ
+# このサイト自身のファイル以外は読み込ませない（noteの記事画像とCloudflareの計測だけ許可）
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; img-src 'self' data: https:; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Cross-Origin-Opener-Policy: same-origin
 
 # CSS・JS は毎回「更新されていないか」を確認する（変わっていなければ再ダウンロードはしない）
 # デザインを変えたときに、古いCSSのまま崩れて見えるのを防ぐため
@@ -9,6 +17,10 @@
   Cache-Control: public, max-age=0, must-revalidate
 /assets/*.js
   Cache-Control: public, max-age=0, must-revalidate
+
+# フォントは中身が変わらないので1年（作り直すときはファイル名を変える）
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
 
 # 画像はほとんど変わらないので1日
 /assets/*.png
@@ -24,4 +36,6 @@
 /program/
   Cache-Control: public, max-age=0, must-revalidate
 /note/
+  Cache-Control: public, max-age=0, must-revalidate
+/profile/
   Cache-Control: public, max-age=0, must-revalidate

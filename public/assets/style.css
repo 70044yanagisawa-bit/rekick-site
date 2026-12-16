@@ -930,3 +930,8 @@ main>section.zero::before{display:none}
 .state-illust{width:auto;height:120px;justify-self:center}
 .states-note{max-width:46em}
 @media (max-width:700px){.states-list div{grid-template-columns:84px 1fr;column-gap:16px;row-gap:4px}.state-illust{grid-row:span 2;height:96px}}
+/* 6つのステップ：イラスト */
+.six-list li{display:grid;grid-template-columns:1fr 76px;align-items:center;column-gap:16px;padding-top:10px;padding-bottom:10px;min-height:96px}
+.six-list li::before{top:50%;transform:translateY(-50%)}
+.six-illust{width:76px;height:76px;object-fit:contain}
+@media (max-width:700px){.six-list li{grid-template-columns:1fr 60px;min-height:80px}.six-illust{width:60px;height:60px}}

@@ -909,3 +909,9 @@ main>section.zero::before{display:none}
 .worry-cards p{align-self:start}
 @media (max-width:760px){.wc-illust{width:44%;max-width:none;max-height:150px;margin-top:16px}}
 .worry-cards li{grid-template-rows:auto 1fr}
+
+/* ===== 考え方の4段：イラスト（Loose Drawing、色をネイビー寄りに加工） ===== */
+.flow-icon.flow-illust{width:auto;height:96px}
+.flow-illust img{display:block;height:100%;width:auto;max-width:100%}
+@media (max-width:700px){.flow-icon.flow-illust{height:80px}}
+.plan-exec{margin-top:28px;max-width:40em;color:var(--sub);line-height:2.1}

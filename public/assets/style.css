@@ -953,3 +953,11 @@ main>section.zero::before{display:none}
 .cause-body .state-card{max-width:360px;margin-top:28px;padding:16px 22px}
 .cause-body .state-card i{width:36px;height:36px}
 @media (max-width:700px){.cause-body .state-card{max-width:none;margin-top:24px}}
+/* スマホ（カーソルなし）：自己規律の円がゆっくり呼吸するように明滅 */
+@keyframes cycle-breath{0%,100%{opacity:0;transform:scale(.86)}50%{opacity:1;transform:scale(1)}}
+@media (hover:none){
+  .cycle-center::before{animation:cycle-breath 5s ease-in-out infinite}
+}
+@media (hover:none) and (prefers-reduced-motion:reduce){
+  .cycle-center::before{animation:none;opacity:1;transform:none}
+}

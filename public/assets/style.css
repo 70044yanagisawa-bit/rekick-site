@@ -1,9 +1,9 @@
 /* フォント：サイトで使う文字だけに絞った自前ファイル（tools/subset-fonts.py で作成） */
-@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/shippori-500.woff2") format("woff2")}
-@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/shippori-600.woff2") format("woff2")}
-@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:700;font-display:swap;src:url("/assets/fonts/shippori-700.woff2") format("woff2")}
-@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/cormorant-500.woff2") format("woff2")}
-@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/cormorant-600.woff2") format("woff2")}
+@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/shippori-500.woff2?v=20261217a") format("woff2")}
+@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/shippori-600.woff2?v=20261217a") format("woff2")}
+@font-face{font-family:"Shippori Mincho";font-style:normal;font-weight:700;font-display:swap;src:url("/assets/fonts/shippori-700.woff2?v=20261217a") format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/cormorant-500.woff2?v=20261217a") format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/cormorant-600.woff2?v=20261217a") format("woff2")}
 /* =========================================================
    REKICK — 白一色と広い余白。見出しは明朝、本文は游ゴシック
    色はここにまとめています。アクセント（--accent）は細い線と番号だけに使う。

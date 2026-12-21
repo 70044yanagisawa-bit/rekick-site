@@ -259,18 +259,9 @@ h2{font-size:clamp(24px,3.2vw,36px)}
 /* 画面下の固定ボタン（スマホ） */
 .fix-cta{display:none}
 
-/* スクロール表示 */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
-.reveal.in{opacity:1;transform:none}
-.no-js .reveal{opacity:1;transform:none}
-
-/* ヒーローの立ち上がり */
-.hero-inner>*{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
-.hero-inner>*:nth-child(2){animation-delay:.12s}
-.hero-inner>*:nth-child(3){animation-delay:.3s}
-.hero-inner>*:nth-child(4){animation-delay:.42s}
-.hero-inner>*:nth-child(5){animation-delay:.54s}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+/* スクロール表示：文字がふわっと上がる演出はやめ、最初から表示する。
+   動きをつけるのは「0円提示」の演出（下の .zero-turn / .zero-falls）だけ */
+.reveal{opacity:1;transform:none;transition:opacity .9s ease,transform .9s ease}
 
 /* ---------- タブレット ---------- */
 @media (max-width:960px){
@@ -723,6 +714,10 @@ main>section.zero::before{display:none}
 .zero-b .zero-falls li:nth-child(3){transition-delay:.9s}
 .zero-b .zero-falls li.is-zero.reveal{transform:scale(.86);transform-origin:left bottom;transition:opacity 1.4s ease 1.9s,transform 1.4s cubic-bezier(.16,.84,.3,1) 1.9s}
 .zero-b .zero-falls li.reveal.in{transform:none}
+/* 0円提示の演出だけは、見えるようになるまで隠しておく */
+.zero-turn.reveal,.zero-b .zero-falls li.reveal{opacity:0}
+.zero-turn.reveal.in,.zero-b .zero-falls li.reveal.in{opacity:1}
+.no-js .zero-turn.reveal,.no-js .zero-b .zero-falls li.reveal{opacity:1;transform:none}
 @media (max-width:700px){
   .zero-b .zero-falls li.is-zero{margin-top:48px!important}
   .zero-b .is-zero .zf-num{font-size:96px}
@@ -853,9 +848,9 @@ main>section.zero::before{display:none}
 /* ===== ファーストビューの出方：ブラー（ぼやけた状態から、ピントが合うように現れる） ===== */
 .hero-photo::before{animation:heroDark 1.4s cubic-bezier(.4,0,.2,1) .1s both}
 .hero-photo .hero-bg{animation:fvBlurBg 2.4s cubic-bezier(.25,.8,.25,1) .1s both;transform:scale(1.06)}
-.hero-photo .hero-inner>*{animation-name:fvBlur;animation-duration:1.4s;animation-timing-function:cubic-bezier(.25,.8,.25,1)}
+/* 最初の画面の文字は、ぼかしや遅れなしで最初から表示する（写真だけが暗い状態からゆっくり現れる） */
+.hero-photo .hero-inner>*{animation:none}
 @keyframes fvBlurBg{from{filter:blur(28px) brightness(.8) saturate(.92) contrast(1.02)}to{filter:blur(0) brightness(.8) saturate(.92) contrast(1.02)}}
-@keyframes fvBlur{from{opacity:0;filter:blur(14px)}to{opacity:1;filter:blur(0)}}
 @media (prefers-reduced-motion:reduce){
   .hero-photo::before{display:none}
   .hero-photo .hero-bg{animation:none;transform:none}

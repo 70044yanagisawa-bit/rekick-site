@@ -42,7 +42,7 @@ const onScroll = () => {
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
-// スクロールで少し上がる
+// 「0円提示」の演出だけ、スクロールして見えたときに動かす（ほかの文章は最初から表示）
 const io = new IntersectionObserver(
   (entries) => entries.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }

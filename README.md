@@ -26,6 +26,7 @@ wrangler.jsonc             Cloudflareの設定（public/ を配信するだけ�
 
 ## 公開前に埋めるところ（`TODO` で検索）
 
+- [ ] **代表紹介の具体的なエピソード** — `public/index.html` の代表紹介にある仮の一文（「練習ではできることが、本番になるとできなくなる。…」）を、畠中さん本人の実際の体験に差し替える
 - [ ] **noteのプロフィールURLと記事** — `public/assets/note-data.js`（下の「noteの記事を足す」）
 - [ ] **料金** — 載せると決まったら、`public/program/index.html` の各プランの回数の下に `<p class="plan-price">…<small>円（税込）</small></p>` を追加（デザインは用意済み）
 - [ ] **トップの写真** — 今は仮の素材（Unsplash、白黒に加工）。ご本人の写真が届いたら `public/assets/photos/` の `pitch`（「0円提示」の背景。横2000px と スマホ用 `-sm` 横1000px の webp）、`athlete`・`business`（縦960×1200のwebp）を差し替え

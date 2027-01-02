@@ -87,3 +87,14 @@ cd public && python3 -m http.server 8080
 
 見出しや短い文は、文節の切れ目（`<wbr>`）と句読点でだけ改行する設定です（iPhoneのSafariでも有効）。
 文章を足すときは、改行してよい位置に `<wbr>` を入れてください。
+
+## HP経由のLINE友だち追加を計測する
+
+サイト内のLINEボタンは `https://87a470053628.lharness.cloud/r/hp` に統一しています。
+`public/assets/rekick-hp-line-qr.png` は、同じHP用refを付けたLIFF URLを格納したQRです。
+PCでは各ページの申込欄に表示し、スマートフォンではLINEボタンから進みます。
+HTMLのリンク先と `public/assets/main.js` の `LINE_URL` は同じ値に保ってください。
+
+LINEハーネスの「リファラルリンク」→「HP｜公式サイト」でクリック数・友だち追加数を確認します。
+このリンクをHP以外へ掲載すると同じHP用refに集計されるため、ほかの媒体は別のrefを作成してください。
+この導線には起動シナリオ・即時pushを設定していません。LINE標準のあいさつ等は別設定です。

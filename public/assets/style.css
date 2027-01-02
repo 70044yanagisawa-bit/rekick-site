@@ -971,3 +971,10 @@ main>section.zero::before{display:none}
 [data-theme="navy"] .section.why h2{color:#fff}
 [data-theme="navy"] .section.why .why-body p{color:#c3ccd8}
 [data-theme="navy"] .section.why .why-body p.why-key{color:#fff}
+
+/* HP経由のLINE申し込み。スマートフォンでは上のボタンから進みます。 */
+.line-qr{max-width:280px;margin:28px auto 0}
+.line-qr-link{display:inline-block;padding:12px;background:#fff;line-height:0;border-radius:8px}
+.line-qr img{display:block;width:216px;max-width:100%;height:auto}
+.line-qr figcaption{margin-top:12px;font-size:13px;line-height:1.7;opacity:.8}
+@media(max-width:760px){.line-qr{display:none}}

@@ -2,9 +2,9 @@
 // LINE公式アカウントの友だち追加URL。
 // ここに入れると、サイト内の「無料トライアル」ボタンがすべてLINEにつながります。
 // 空のままだと、ボタンはページ下の申し込み欄へ移動するだけです。
-// 例: "https://lin.ee/xxxxxxx"
+// HP専用の流入計測リンク（ref_code: hp）。QRコードも同じ経路を使います。
 // ============================================================
-const LINE_URL = "https://lin.ee/TPSVSPO";
+const LINE_URL = "https://87a470053628.lharness.cloud/r/hp";
 
 document.documentElement.classList.remove("no-js");
 
